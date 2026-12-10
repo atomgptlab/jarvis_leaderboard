@@ -1,0 +1,19 @@
+{
+    "model_name": "Atomsh-qwen4-35b-a3b",
+    "project_url": "https://github.com/atomgptlab/atomsh",
+    "date_submitted": "12-09-2026",
+    "author_email": "kchoudh2@jhu.edu",
+    "database_version": "terminal-bench-core==0.1.1",
+    "team_name": "AtomGPT",
+    "time_taken_seconds": {
+        "AI-AgentTask-task_resolved-terminal_bench_core_0_1_1-test-acc.csv.zip": "18346"
+    },
+    "language": "python",
+    "os": "linux",
+    "software_used": "atomsh==2026.9.3,terminal-bench==0.2.18,docker,vllm",
+    "hardware_used": "local workstation; agent inference served by atomgpt.org from vLLM on an NVIDIA RTX PRO 6000 Blackwell (Qwen/Qwen4-35B-A3B-FP8, served as rtx.qwen4-35b-a3b)",
+    "git_url": [
+        "https://github.com/atomgptlab/atomsh"
+    ],
+    "notes": "One attempt per task, 2 concurrent. 42/80 resolved. Three tasks could not be attempted because their task images no longer build for any harness: fix-git (its upstream repository TheMikeMerrill/personal-site has been deleted) and qemu-startup, qemu-alpine-ssh (Debian bullseye-security packages now return 404); they count as unresolved. eval-mteb was rerun once after its first image build failed on a full disk. Five tasks whose images ship Python 3.8/3.9 (fix-pandas-version, swe-bench-astropy-1, swe-bench-astropy-2, swe-bench-fsspec, swe-bench-langcodes) were rerun after the adapter gained a uv-managed Python 3.12 fallback, since atomsh requires Python >= 3.10 and was otherwise never installed there."
+}
