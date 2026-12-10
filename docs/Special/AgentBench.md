@@ -18,27 +18,50 @@ rather than 1.0. And some tasks penalise an agent for reasons unrelated to
 skill - one grader could not decode the video codec an agent legitimately
 chose, failing a task whose output was otherwise correct.
 
-Every task in every entry was actually attempted. Nine tasks in the first
-atomsh run were refused by an account rate limit before the agent made a
-single tool call; those nine were rerun once the limit was lifted and three of
-them resolve, which is the difference between 0.25 and the 0.2875 shown here.
+Two atomsh entries are listed, one per model, both driven by the same
+adapter. Atomsh with Qwen4-35B-A3B (FP8, served with vLLM on one RTX PRO 6000
+Blackwell) resolves 42 of 80, 0.525; with gemma-4-26b it resolves 23 of 80,
+0.2875.
+
+Not every task in the gemma-4-26b entry was attempted. Atomsh requires
+Python 3.10 or newer, and five task images ship 3.8 or 3.9
+(fix-pandas-version and swe-bench astropy-1, astropy-2, fsspec and
+langcodes). There pip finds no installable release, the agent is absent, and
+the task scores zero with no tool call made. The adapter now installs atomsh
+into a uv-managed Python 3.12 in that case, leaving the task's own interpreter
+untouched. The Qwen4 entry was measured with that fix and resolves all five;
+gemma-4-26b is no longer served, so its entry could not be rerun and its five
+zeros stand. Separately, nine tasks in the first gemma-4-26b run were refused
+by an account rate limit before the agent made a single tool call; those nine
+were rerun once the limit was lifted and three of them resolve, which is the
+difference between 0.25 and 0.2875.
+
+Three tasks can no longer be built by anyone, so every new run scores them
+zero: fix-git clones a GitHub repository that has since been deleted, and
+qemu-startup and qemu-alpine-ssh install Debian bullseye-security packages
+that now return 404. The third-party rows were measured before either broke.
 
 ## Reproducing these numbers
 
-The atomsh entry, end to end:
+The atomsh Qwen4 entry, end to end:
 
 ```bash
 pip install terminal-bench==0.2.18
 git clone https://github.com/atomgptlab/jarvis_leaderboard
-cd jarvis_leaderboard/jarvis_leaderboard/contributions/atomsh_gemma4_26b
+cd jarvis_leaderboard/jarvis_leaderboard/contributions/atomsh_qwen4_35b_a3b
 
 export ATOMSH_API_KEY=...        # or: atomsh login
 PYTHONPATH=. tb run \
   --dataset terminal-bench-core==0.1.1 \
   --agent-import-path tb_agents.atomsh_agent:AtomshAgent \
-  -k source=pypi --n-concurrent 4 --n-attempts 1 \
-  --output-path runs/atomsh
+  -k source=pypi -k version=2026.9.3 -k model_name=rtx.qwen4-35b-a3b \
+  --n-concurrent 2 --n-attempts 1 \
+  --output-path runs/atomsh_qwen4
 ```
+
+Each task builds its own Docker image, and the build cache they leave is not
+removed by the harness's cleanup; over a full run it grows by tens of GB, so
+keep space free or run `docker builder prune -f` between tasks.
 
 `tb_agents/atomsh_agent.py` in that directory is the whole adapter: it installs
 the agent into each task container and runs one non-interactive prompt.
