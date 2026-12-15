@@ -1,0 +1,14 @@
+{
+    "model_name": "baku_poregrid_lgbm",
+    "project_url": "https://github.com/alexanderlvdi/verified-results",
+    "date_submitted": "12-15-2026",
+    "author_email": "alaverdi1789@gmail.com",
+    "database_version": "12-2026",
+    "team_name": "Baku",
+    "language": "python",
+    "os": "linux",
+    "hardware_used": "ARM64 CPU (no GPU, no pretrained models)",
+    "time_taken_seconds": {
+        "AI-SinglePropertyPrediction-co2-hmof-test-mae.csv.zip": ""
+    }
+}
