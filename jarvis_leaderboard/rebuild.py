@@ -480,10 +480,16 @@ def get_metric_value(
             ).atoms
             # print("atoms_target", atoms_target)
             # print("atoms_pred", atoms_pred)
-            rms_dist = matcher.get_rms_dist(
-                atoms_pred.pymatgen_converter(),
-                atoms_target.pymatgen_converter(),
-            )
+            # A generated structure that is not a valid crystal (e.g. an
+            # unknown element symbol) counts as unmatched, like a
+            # StructureMatcher miss, instead of crashing the build.
+            try:
+                rms_dist = matcher.get_rms_dist(
+                    atoms_pred.pymatgen_converter(),
+                    atoms_target.pymatgen_converter(),
+                )
+            except Exception:
+                rms_dist = None
             # rms_dist = np.abs(
             #    atoms_target.lattice.abc[0] - atoms_pred.lattice.abc[0]
             ##    #atoms_target.volume - atoms_pred.volume
