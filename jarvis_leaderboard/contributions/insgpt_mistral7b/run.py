@@ -6,7 +6,7 @@ held-out test split; the generated crystal string is parsed to a structure and
 scored as AtomGen (StructureMatcher RMSD + per-parameter lattice MAE).
 
 Reproduce:
-  # adapter + dataset on Hugging Face (knc6/insgpt_mistral7b, knc6/insgpt_dft)
+  # adapter + dataset on Hugging Face (atomgptlab/insgpt_mistral7b, atomgptlab/insgpt_dft)
   python eval_spectra.py --adapter <method>/final --base unsloth/mistral-7b \
       --data data/ins --output runs/ins_<tag>
   # then: make_atomgen.py --probe ins --method insgpt_mistral7b \

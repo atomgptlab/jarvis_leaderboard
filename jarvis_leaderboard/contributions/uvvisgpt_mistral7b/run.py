@@ -6,7 +6,7 @@ held-out test split; the generated crystal string is parsed to a structure and
 scored as AtomGen (StructureMatcher RMSD + per-parameter lattice MAE).
 
 Reproduce:
-  # adapter + dataset on Hugging Face (knc6/uvvisgpt_mistral7b, knc6/uvvisgpt_dft)
+  # adapter + dataset on Hugging Face (atomgptlab/uvvisgpt_mistral7b, atomgptlab/uvvisgpt_dft)
   python eval_spectra.py --adapter <method>/final --base unsloth/mistral-7b \
       --data data/uvvis --output runs/uvvis_<tag>
   # then: make_atomgen.py --probe uvvis --method uvvisgpt_mistral7b \

@@ -6,7 +6,7 @@ held-out test split; the generated crystal string is parsed to a structure and
 scored as AtomGen (StructureMatcher RMSD + per-parameter lattice MAE).
 
 Reproduce:
-  # adapter + dataset on Hugging Face (knc6/edosgpt_qwen3_4b, knc6/edosgpt_dft)
+  # adapter + dataset on Hugging Face (atomgptlab/edosgpt_qwen3_4b, atomgptlab/edosgpt_dft)
   python eval_spectra.py --adapter <method>/final --base unsloth/Qwen3-4B-Base \
       --data data/edos --output runs/edos_<tag>
   # then: make_atomgen.py --probe edos --method edosgpt_qwen3_4b \

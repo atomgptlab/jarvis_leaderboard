@@ -6,7 +6,7 @@ held-out test split; the generated crystal string is parsed to a structure and
 scored as AtomGen (StructureMatcher RMSD + per-parameter lattice MAE).
 
 Reproduce:
-  # adapter + dataset on Hugging Face (knc6/ramangpt_glm4_9b, knc6/ramangpt_dft)
+  # adapter + dataset on Hugging Face (atomgptlab/ramangpt_glm4_9b, atomgptlab/ramangpt_dft)
   python eval_spectra.py --adapter <method>/final --base unsloth/GLM-4-9B-0414 \
       --data data/raman --output runs/raman_<tag>
   # then: make_atomgen.py --probe raman --method ramangpt_glm4_9b \
