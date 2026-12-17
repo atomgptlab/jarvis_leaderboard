@@ -126,7 +126,7 @@ benchmark it entered, and get the exact steps to add your own:
   <div class="column">
     <div class="card">
 <h3>Methodologies</h3><p>Available Methods:504</p>
-      <a href="https://github.com/usnistgov/jarvis_leaderboard/tree/main/jarvis_leaderboard/contributions">Learn more</a>
+      <a href="https://github.com/atomgptlab/jarvis_leaderboard/tree/main/jarvis_leaderboard/contributions">Learn more</a>
     </div>
   </div>
 

@@ -20,7 +20,7 @@
 <a name="tree"></a>
 # A tree diagram for directory and file structure
 
-![Tree](https://raw.githubusercontent.com/usnistgov/jarvis_leaderboard/develop/jarvis_leaderboard/Tree.jpg)
+![Tree](https://raw.githubusercontent.com/atomgptlab/jarvis_leaderboard/develop/jarvis_leaderboard/Tree.jpg)
 
 
 # How to contribute
@@ -40,18 +40,18 @@ Related article: [https://www.toolsqa.com/git/how-to-create-github-account/](htt
 
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/usnistgov/jarvis_leaderboard/develop/jarvis_leaderboard/images/github1.png" alt="GitHub"  width="600"/>
+   <img src="https://raw.githubusercontent.com/atomgptlab/jarvis_leaderboard/develop/jarvis_leaderboard/images/github1.png" alt="GitHub"  width="600"/>
 </p>
 
 Suppose you choose your username as “knc6”, you’ll have a webpage at [https://github.com/knc6](https://github.com/knc6) . Ofcourse, choose some other username of your choice, but for the following demo, we will use the “knc6” as an example username. 
 
 
 
-Once you have the GitHub account, go to the website [https://github.com/usnistgov/jarvis_leaderboard](https://github.com/usnistgov/jarvis_leaderboard). Here [`Fork`](https://github.com/usnistgov/jarvis_leaderboard/fork) (make your own copy) of the JARVIS-Leaderbord repo by clicking on the “Fork” button. Also, feel free to click on the “Star” button if you like the JARVIS-Leaderboard project.
+Once you have the GitHub account, go to the website [https://github.com/atomgptlab/jarvis_leaderboard](https://github.com/atomgptlab/jarvis_leaderboard). Here [`Fork`](https://github.com/atomgptlab/jarvis_leaderboard/fork) (make your own copy) of the JARVIS-Leaderbord repo by clicking on the “Fork” button. Also, feel free to click on the “Star” button if you like the JARVIS-Leaderboard project.
 
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/usnistgov/jarvis_leaderboard/develop/jarvis_leaderboard/images/github2.png" alt="GitHub"  width="600"/>
+   <img src="https://raw.githubusercontent.com/atomgptlab/jarvis_leaderboard/develop/jarvis_leaderboard/images/github2.png" alt="GitHub"  width="600"/>
 </p>
 
 
@@ -60,7 +60,7 @@ Now, go to your forked version of the JARVIS-Leaderboard. For a username “knc6
 
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/usnistgov/jarvis_leaderboard/develop/jarvis_leaderboard/images/github3.png" alt="GitHub"  width="600"/>
+   <img src="https://raw.githubusercontent.com/atomgptlab/jarvis_leaderboard/develop/jarvis_leaderboard/images/github3.png" alt="GitHub"  width="600"/>
 </p>
 
 
@@ -69,7 +69,7 @@ If you are not familiar with pull requests checkout this [link](https://makeapul
 
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/usnistgov/jarvis_leaderboard/develop/jarvis_leaderboard/images/github4.png" alt="GitHub"  width="600"/>
+   <img src="https://raw.githubusercontent.com/atomgptlab/jarvis_leaderboard/develop/jarvis_leaderboard/images/github4.png" alt="GitHub"  width="600"/>
 </p>
 
 
@@ -118,7 +118,7 @@ If successful with basic GitHub setup, follow the guidelines:
 
   Ensure `vasp_pbe_teamX` row exists at:
 
-  `http://127.0.0.1:8000/usnistgov/jarvis_leaderboard/ES/SinglePropertyPrediction/bandgap_JVASP_1002_Si/`
+  `http://127.0.0.1:8000/atomgptlab/jarvis_leaderboard/ES/SinglePropertyPrediction/bandgap_JVASP_1002_Si/`
 
   Now add changes, `git add jarvis_leaderboard/contributions/vasp_pbe_teamX`
 
@@ -126,7 +126,7 @@ If successful with basic GitHub setup, follow the guidelines:
 
   `git push`
 
-  Now go to your forked github repo and make a pull reuqest (PR) to `usnistgov/jarvis_leaderboard` in `develop` branch
+  Now go to your forked github repo and make a pull reuqest (PR) to `atomgptlab/jarvis_leaderboard` in `develop` branch
 
   If you are not familiar with pull requests checkout this [link](https://makeapullrequest.com/)
 
@@ -146,7 +146,7 @@ If successful with basic GitHub setup, follow the guidelines:
 
   `pip install alignn`
 
-  `wget https://raw.githubusercontent.com/usnistgov/alignn/main/alignn/examples/sample_data/config_example.json`
+  `wget https://raw.githubusercontent.com/atomgptlab/alignn/main/alignn/examples/sample_data/config_example.json`
 
   `train_folder.py --root_dir "Out" --config "config_example.json" --output_dir="temp"`
 
@@ -173,7 +173,7 @@ If successful with basic GitHub setup, follow the guidelines:
   Run `python jarvis_leaderboard/rebuild.py` to check there are no errors
 
   Run `mkdocs serve` to check if the new benchmark exists, e.g. at page
-  `http://127.0.0.1:8000/usnistgov/jarvis_leaderboard/AI/SinglePropertyPrediction/exfoliation_energy/`
+  `http://127.0.0.1:8000/atomgptlab/jarvis_leaderboard/AI/SinglePropertyPrediction/exfoliation_energy/`
 
    Add. commit and push your changes, e.g.:
 
@@ -183,7 +183,7 @@ If successful with basic GitHub setup, follow the guidelines:
 
    `git push origin main` 
 
-  Make a pull request from your fork to the source repo at usnistgov/jarvis_leaderboard `develop` branch
+  Make a pull request from your fork to the source repo at atomgptlab/jarvis_leaderboard `develop` branch
 
 Notes:
 
@@ -258,7 +258,7 @@ Notes:
 
 # Help
 
-Ask a question/raise an [issue on GitHub](https://github.com/usnistgov/jarvis_leaderboard/issues).
+Ask a question/raise an [issue on GitHub](https://github.com/atomgptlab/jarvis_leaderboard/issues).
 You can also email Kamal Choudhary if needed (kamal.choudhary@nist.gov). However, we recommend using the GitHub issues for any questions/concerns.
        
 <a name="citation"></a>

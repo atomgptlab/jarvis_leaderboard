@@ -1,6 +1,6 @@
 Token classification/Named Entity Recognition
 
-See: https://github.com/usnistgov/chemnlp
+See: https://github.com/atomgptlab/chemnlp
 
 <!--number_of_contributions--> - Number of contributions: 1
 

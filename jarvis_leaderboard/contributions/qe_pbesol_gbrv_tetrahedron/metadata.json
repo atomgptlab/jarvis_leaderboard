@@ -20,6 +20,6 @@
     "software_used": "quantum espresso",
     "hardware_used": "raritan, mr-french",
     "git_url": [
-        "https://github.com/usnistgov/jarvis"
+        "https://github.com/atomgptlab/jarvis"
     ]
 }

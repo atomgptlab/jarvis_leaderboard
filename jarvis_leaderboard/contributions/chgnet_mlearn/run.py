@@ -11,7 +11,7 @@ pip install -q chgnet
 
 import os
 if not os.path.exists('jarvis_leaderboard'):
-  !git clone https://github.com/usnistgov/jarvis_leaderboard.git
+  !git clone https://github.com/atomgptlab/jarvis_leaderboard.git
 os.chdir('jarvis_leaderboard')
 !pip install -e .
 

@@ -14,6 +14,6 @@
     "hardware_used": "nisaba-cluster at NIST, V100 Tesla GPU",
     "git_url": [
         "https://github.com/YKQ98/Matformer",
-        "https://github.com/usnistgov/jarvis"
+        "https://github.com/atomgptlab/jarvis"
     ]
 }

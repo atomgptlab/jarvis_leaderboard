@@ -23,7 +23,7 @@ print(train_df)
 print(val_df)
 print(test_df)
 if not os.path.exists('config_example.json'):
- cmd = 'wget https://raw.githubusercontent.com/usnistgov/alignn/main/alignn/examples/sample_data/config_example.json -O config_example.json'
+ cmd = 'wget https://raw.githubusercontent.com/atomgptlab/alignn/main/alignn/examples/sample_data/config_example.json -O config_example.json'
  os.system(cmd)
 config = loadjson('config_example.json')
 config['n_train'] = len(train_df)

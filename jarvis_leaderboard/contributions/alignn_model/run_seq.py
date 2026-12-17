@@ -37,7 +37,7 @@ for task in tasks:
     n_val = dataset_info["n_val"]
     n_test = dataset_info["n_test"]
 
-    cmd='wget https://raw.githubusercontent.com/usnistgov/alignn/main/alignn/examples/sample_data/config_example.json'
+    cmd='wget https://raw.githubusercontent.com/atomgptlab/alignn/main/alignn/examples/sample_data/config_example.json'
     config = loadjson('config_example.json')
     config['n_train'] = n_train
     config['n_val'] = n_val

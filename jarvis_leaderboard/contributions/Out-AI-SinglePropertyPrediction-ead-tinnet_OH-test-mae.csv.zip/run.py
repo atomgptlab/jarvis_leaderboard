@@ -91,7 +91,7 @@ bench_files = [
     "AI-SinglePropertyPrediction-ead-tinnet_O-test-mae.csv.zip",
     "AI-SinglePropertyPrediction-ead-tinnet_OH-test-mae.csv.zip",
 ]
-# wget https://raw.githubusercontent.com/usnistgov/alignn/main/alignn/examples/sample_data/config_example.json
+# wget https://raw.githubusercontent.com/atomgptlab/alignn/main/alignn/examples/sample_data/config_example.json
 config = loadjson("config_example.json")
 for i in bench_files:
     out_dir = "Out-" + i
