@@ -1,0 +1,25 @@
+{
+    "model_name": "SpectraGPT",
+    "project_url": "https://github.com/atomgptlab/atomgpt",
+    "date_submitted": "10-26-2026",
+    "author_email": "writetokamal.1989@gmail.com",
+    "database_version": "10-26-2026",
+    "team_name": "AtomGPT",
+    "language": "python",
+    "os": "linux",
+    "software_used": "jarvis-tools,torch,transformers,peft,unsloth,atomgpt",
+    "hardware_used": "atomgptcluster GB10 (NVIDIA Grace-Blackwell)",
+    "git_url": [
+        "https://github.com/atomgptlab/atomgpt"
+    ],
+    "base_model": "unsloth/GLM-4-9B-0414",
+    "time_taken_seconds": {
+        "AI-AtomGen-diffract-dft_3d-test-rmse.csv.zip": "",
+        "AI-AtomGen-diffract_a-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_b-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_c-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_alpha-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_beta-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_gamma-dft_3d-test-mae.csv.zip": ""
+    }
+}
