@@ -41,7 +41,7 @@ Individual data in the form of csv.zip files for each benchmark and method. Each
 - Metric (e.g., mae)
 
 ## Directory and File Structure
-![Tree](https://raw.githubusercontent.com/usnistgov/jarvis_leaderboard/develop/jarvis_leaderboard/Tree.jpg)
+![Tree](https://raw.githubusercontent.com/atomgptlab/jarvis_leaderboard/develop/jarvis_leaderboard/Tree.jpg)
 
 ## How to Contribute
 
@@ -95,7 +95,7 @@ Individual data in the form of csv.zip files for each benchmark and method. Each
 3. MULTIMAE: MAE sum of multiple entries, Euclidean distance
 
 ## Help
-For questions or concerns, raise an [issue on GitHub](https://github.com/usnistgov/jarvis_leaderboard/issues) or email Kamal Choudhary (kamal.choudhary@nist.gov).
+For questions or concerns, raise an [issue on GitHub](https://github.com/atomgptlab/jarvis_leaderboard/issues) or email Kamal Choudhary (kamal.choudhary@nist.gov).
 
 ## Citation
 [JARVIS-Leaderboard: a large scale benchmark of materials design methods](https://www.nature.com/articles/s41524-024-01259-w)

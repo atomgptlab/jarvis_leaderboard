@@ -1,6 +1,6 @@
 Quantum computation contributions
 
-See: https://github.com/usnistgov/atomqc
+See: https://github.com/atomgptlab/atomqc
 
 <!--number_of_contributions--> - Number of contributions: 6
 

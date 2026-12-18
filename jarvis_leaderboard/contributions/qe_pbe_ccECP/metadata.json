@@ -21,6 +21,6 @@
     "bulk_modulus_fitting": "Birch",
     "hardware_used": "raritan-cluster at NIST, dobby cluster at NIST, kisir cluster at UMBC",
     "git_url": [
-        "https://github.com/usnistgov/jarvis"
+        "https://github.com/atomgptlab/jarvis"
     ]
 }

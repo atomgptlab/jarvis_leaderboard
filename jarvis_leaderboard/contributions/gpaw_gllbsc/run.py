@@ -38,7 +38,7 @@ def get_band_gap(atoms=None, cutoff=500,kpts=[7,7,7]):
 # QP_gap,KS_gap,dxc = get_band_gap(atoms=atoms)
 
 
-df=pd.read_csv('https://github.com/usnistgov/jarvis_leaderboard/raw/main/jarvis_leaderboard/contributions/vasp_tbmbj/ES-SinglePropertyPrediction-bandgap-dft_3d-test-mae.csv.zip')
+df=pd.read_csv('https://github.com/atomgptlab/jarvis_leaderboard/raw/main/jarvis_leaderboard/contributions/vasp_tbmbj/ES-SinglePropertyPrediction-bandgap-dft_3d-test-mae.csv.zip')
 
 
 for i,ii in df.iterrows():

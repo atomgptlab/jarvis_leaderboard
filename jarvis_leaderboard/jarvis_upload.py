@@ -17,7 +17,7 @@ parser.add_argument(
 
 parser.add_argument(
     "--upstream_repo_username",
-    default="usnistgov",
+    default="atomgptlab",
     help="Upstream/source repo user name",
 )
 
@@ -208,6 +208,6 @@ def upload():
 if __name__ == "__main__":
     upload()
 # export upstream_repo_name=jarvis_leaderboard
-# export upstream_repo_username=usnistgov
+# export upstream_repo_username=atomgptlab
 # export my_user_name=knc6
 # curl -u $my_user_name https://api.github.com/repos/$upstream_repo_username/$upstream_repo_name/forks -d ''

@@ -57,7 +57,7 @@
     "software_used": "jarvis-tools,numpy,scipy,torch,alignn",
     "hardware_used": "nisaba-cluster at NIST, V100 Tesla GPU",
     "git_url": [
-        "https://github.com/usnistgov/jarvis",
-        "https://github.com/usnistgov/alignn"
+        "https://github.com/atomgptlab/jarvis",
+        "https://github.com/atomgptlab/alignn"
     ]
 }

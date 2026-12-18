@@ -3,7 +3,7 @@
 #conda activate /wrk/knc6/Software/tb3
 #conda install -c conda-forge julia=1.6.2
 #pip install requests
-#git clone https://github.com/usnistgov/tb3py.git
+#git clone https://github.com/atomgptlab/tb3py.git
 #cd tb3py
 #python setup.py develop
 

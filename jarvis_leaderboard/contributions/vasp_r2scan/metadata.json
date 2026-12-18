@@ -1,6 +1,6 @@
 {
     "model_name": "VASP R2SCAN",
-    "project_url": "https://github.com/usnistgov/jarvis",
+    "project_url": "https://github.com/atomgptlab/jarvis",
     "date_submitted": "05-12-2023",
     "author_email": "daniel.wines@nist.gov",
     "database_version": "12-12-2022",
@@ -14,7 +14,7 @@
     "software_used": "jarvis-tools,VASP 6.0",
     "hardware_used": "dobby cluster at NIST",
     "git_url": [
-        "https://github.com/usnistgov/jarvis",
-        "https://github.com/usnistgov/jarvis"
+        "https://github.com/atomgptlab/jarvis",
+        "https://github.com/atomgptlab/jarvis"
     ]
 }
