@@ -1,0 +1,16 @@
+{
+    "model_name": "Qwen3-VL-8B wide LoRA (r16; vision + attention + MLP)",
+    "project_url": "https://github.com/zyzou8/hackathon_2.8",
+    "date_submitted": "12-17-2026",
+    "author_email": "yuxi@psu.edu",
+    "database_version": "knc6/microscopygpt-c2db-stem (Hugging Face, train 3155 / test 352)",
+    "team_name": "supersonic",
+    "time_taken_seconds": {
+        "AI-AtomGen-stem-c2db-test-rmse.csv.zip": "2624 (training, 1x A100)"
+    },
+    "language": "python",
+    "os": "linux",
+    "software_used": "unsloth==2026.12.9,torch==2.14.1,transformers==5.18.0,trl==1.19.0,peft==0.22.0,pymatgen",
+    "hardware_used": "1x NVIDIA A100, Roar Collab (Penn State)",
+    "git_url": ["https://github.com/zyzou8/hackathon_2.8"]
+}

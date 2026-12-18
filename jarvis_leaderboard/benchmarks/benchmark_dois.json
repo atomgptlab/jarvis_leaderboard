@@ -668,46 +668,60 @@
                 "https://doi.org/10.1088/0953-8984/23/5/053201"
             ],
             "c2db_stem.json.zip": [
-                "https://doi.org/10.1088/2053-1583/aacfc1"
+                "https://doi.org/10.1088/2053-1583/aacfc1",
+                "https://doi.org/10.1021/acs.jpclett.5c01257"
             ],
             "c2db_stem_a.json.zip": [
-                "https://doi.org/10.1088/2053-1583/aacfc1"
+                "https://doi.org/10.1088/2053-1583/aacfc1",
+                "https://doi.org/10.1021/acs.jpclett.5c01257"
             ],
             "c2db_stem_alpha.json.zip": [
-                "https://doi.org/10.1088/2053-1583/aacfc1"
+                "https://doi.org/10.1088/2053-1583/aacfc1",
+                "https://doi.org/10.1021/acs.jpclett.5c01257"
             ],
             "c2db_stem_b.json.zip": [
-                "https://doi.org/10.1088/2053-1583/aacfc1"
+                "https://doi.org/10.1088/2053-1583/aacfc1",
+                "https://doi.org/10.1021/acs.jpclett.5c01257"
             ],
             "c2db_stem_beta.json.zip": [
-                "https://doi.org/10.1088/2053-1583/aacfc1"
+                "https://doi.org/10.1088/2053-1583/aacfc1",
+                "https://doi.org/10.1021/acs.jpclett.5c01257"
             ],
             "c2db_stem_c.json.zip": [
-                "https://doi.org/10.1088/2053-1583/aacfc1"
+                "https://doi.org/10.1088/2053-1583/aacfc1",
+                "https://doi.org/10.1021/acs.jpclett.5c01257"
             ],
             "c2db_stem_gamma.json.zip": [
-                "https://doi.org/10.1088/2053-1583/aacfc1"
+                "https://doi.org/10.1088/2053-1583/aacfc1",
+                "https://doi.org/10.1021/acs.jpclett.5c01257"
             ],
             "dft_3d_diffract.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
             ],
             "dft_3d_diffract_a.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
             ],
             "dft_3d_diffract_alpha.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
             ],
             "dft_3d_diffract_b.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
             ],
             "dft_3d_diffract_beta.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
             ],
             "dft_3d_diffract_c.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
             ],
             "dft_3d_diffract_gamma.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
             ],
             "dft_3d_edos.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1"
@@ -794,25 +808,32 @@
                 "https://doi.org/10.1038/s41524-020-00440-1"
             ],
             "dft_3d_raman2.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.48550/arXiv.2606.03764"
             ],
             "dft_3d_raman2_a.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.48550/arXiv.2606.03764"
             ],
             "dft_3d_raman2_alpha.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.48550/arXiv.2606.03764"
             ],
             "dft_3d_raman2_b.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.48550/arXiv.2606.03764"
             ],
             "dft_3d_raman2_beta.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.48550/arXiv.2606.03764"
             ],
             "dft_3d_raman2_c.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.48550/arXiv.2606.03764"
             ],
             "dft_3d_raman2_gamma.json.zip": [
-                "https://doi.org/10.1038/s41524-020-00440-1"
+                "https://doi.org/10.1038/s41524-020-00440-1",
+                "https://doi.org/10.48550/arXiv.2606.03764"
             ],
             "dft_3d_uvvis.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1"
