@@ -1,0 +1,25 @@
+{
+    "model_name": "brezelstem",
+    "project_url": "https://github.com/OHANAN1/mic-hackathon_brezelstem",
+    "date_submitted": "12-18-2026",
+    "author_email": "boehmlou@usp.br",
+    "database_version": "10-26-2026",
+    "team_name": "brezelstem",
+    "language": "python",
+    "os": "linux",
+    "software_used": "jarvis-tools,torch,transformers,peft,pymatgen",
+    "hardware_used": "NVIDIA GeForce RTX 4090",
+    "git_url": [
+        "https://github.com/OHANAN1/mic-hackathon_brezelstem"
+    ],
+    "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+    "time_taken_seconds": {
+        "AI-AtomGen-stem-c2db-test-rmse.csv.zip": "1180",
+        "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": "1180",
+        "AI-AtomGen-stem_b-c2db-test-mae.csv.zip": "1180",
+        "AI-AtomGen-stem_c-c2db-test-mae.csv.zip": "1180",
+        "AI-AtomGen-stem_alpha-c2db-test-mae.csv.zip": "1180",
+        "AI-AtomGen-stem_beta-c2db-test-mae.csv.zip": "1180",
+        "AI-AtomGen-stem_gamma-c2db-test-mae.csv.zip": "1180"
+    }
+}
