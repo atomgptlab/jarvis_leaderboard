@@ -1,6 +1,6 @@
 {
     "model_name": "Qwen3-VL-8B wide LoRA (r16; vision + attention + MLP)",
-    "project_url": "https://github.com/zyzou8/hackathon_2.8",
+    "project_url": "https://huggingface.co/datasets/knc6/microscopygpt-c2db-stem",
     "date_submitted": "12-17-2026",
     "author_email": "yuxi@psu.edu",
     "database_version": "knc6/microscopygpt-c2db-stem (Hugging Face, train 3155 / test 352)",
