@@ -807,33 +807,33 @@
             "dft_3d_nqr_gamma.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1"
             ],
-            "dft_3d_raman2.json.zip": [
+            "ramandb_raman.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1",
-                "https://doi.org/10.48550/arXiv.2606.03764"
+                "https://doi.org/10.1038/s41598-026-79781-8"
             ],
-            "dft_3d_raman2_a.json.zip": [
+            "ramandb_raman_a.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1",
-                "https://doi.org/10.48550/arXiv.2606.03764"
+                "https://doi.org/10.1038/s41598-026-79781-8"
             ],
-            "dft_3d_raman2_alpha.json.zip": [
+            "ramandb_raman_alpha.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1",
-                "https://doi.org/10.48550/arXiv.2606.03764"
+                "https://doi.org/10.1038/s41598-026-79781-8"
             ],
-            "dft_3d_raman2_b.json.zip": [
+            "ramandb_raman_b.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1",
-                "https://doi.org/10.48550/arXiv.2606.03764"
+                "https://doi.org/10.1038/s41598-026-79781-8"
             ],
-            "dft_3d_raman2_beta.json.zip": [
+            "ramandb_raman_beta.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1",
-                "https://doi.org/10.48550/arXiv.2606.03764"
+                "https://doi.org/10.1038/s41598-026-79781-8"
             ],
-            "dft_3d_raman2_c.json.zip": [
+            "ramandb_raman_c.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1",
-                "https://doi.org/10.48550/arXiv.2606.03764"
+                "https://doi.org/10.1038/s41598-026-79781-8"
             ],
-            "dft_3d_raman2_gamma.json.zip": [
+            "ramandb_raman_gamma.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1",
-                "https://doi.org/10.48550/arXiv.2606.03764"
+                "https://doi.org/10.1038/s41598-026-79781-8"
             ],
             "dft_3d_uvvis.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1"
