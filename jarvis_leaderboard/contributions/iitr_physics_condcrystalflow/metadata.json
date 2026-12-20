@@ -19,6 +19,6 @@
     "AI-AtomGen-stem_beta-c2db-test-mae.csv.zip": 157.76,
     "AI-AtomGen-stem_gamma-c2db-test-mae.csv.zip": 157.76
   },
-  "software_used": "Python 3.12.11, torch==2.4.0, numpy==1.26.4, scipy==1.16.2, scikit-learn==1.7.2, pandas==2.3.3, Pillow==11.3.0, ase==3.26.0, jarvis-tools==2025.5.30, pymatgen==2025.10.7, pyarrow==21.0.0 (trained strictly from scratch on C2DB STEM training split, zero external pretrained weights)",
-  "hardware_used": "Intel(R) Xeon(R) Gold 6154 CPU @ 3.00GHz (72 vCPUs, 377 GiB RAM) + NVIDIA Quadro P2200 (5 GiB VRAM, native FP32), Linux x86_64"
+  "software_used": "Python 3.12.11, torch==2.4.0, numpy==1.26.4, scipy==1.16.2, scikit-learn==1.7.2, pandas==2.3.3, Pillow==11.3.0, ase==3.26.0, jarvis-tools==2025.5.30, pymatgen==2025.10.7, pyarrow==21.0.0",
+  "hardware_used": "Intel(R) Xeon(R) Gold 6154 CPU @ 3.00GHz (72 vCPUs, 377 GiB RAM) + NVIDIA Quadro P2200 (5 GiB VRAM, FP32), Linux x86_64"
 }
