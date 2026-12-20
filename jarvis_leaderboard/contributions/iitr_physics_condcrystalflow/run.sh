@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# JARVIS-Leaderboard reproduction script for CondCrystalFlowV2-FixedCellRefined
+# JARVIS-Leaderboard reproduction script for CondCrystalFlowV3-DualPoolRefV3
 # Benchmarks (7 self-consistent AtomGen C2DB STEM archives, 352 official test images):
 #   AI-AtomGen-stem-c2db-test-rmse.csv.zip
 #   AI-AtomGen-stem_{a,b,c,alpha,beta,gamma}-c2db-test-mae.csv.zip
@@ -12,8 +12,8 @@ set -euo pipefail
 #      exact 7-archive parity against this contribution directory via
 #      `scripts/generative/verify_generative_archives.py` without reading test targets.
 #   2. Standalone inside `jarvis_leaderboard/contributions/iitr_physics_condcrystalflow/`:
-#      clones `MICROSCOPYGPT_GIT_URL` at `MICROSCOPYGPT_REF` (default `v2.0.0-atomgen`),
-#      downloads and SHA256-verifies `condcrystalflow_v2_bundle.pkl.gz` and pinned test inputs
+#      clones `MICROSCOPYGPT_GIT_URL` at `MICROSCOPYGPT_REF` (default `v3.0.0-atomgen`),
+#      downloads and SHA256-verifies `condcrystalflow_v3_bundle.pkl.gz` and pinned test inputs
 #      (projecting only `id`, `image`, `question`), regenerates all 7 archives, and verifies parity
 #      against this directory without reading test targets.
 
@@ -21,7 +21,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CANDIDATE_REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 
 MICROSCOPYGPT_GIT_URL="${MICROSCOPYGPT_GIT_URL:-https://github.com/akp0008/MicroscopyGPT.git}"
-MICROSCOPYGPT_REF="${MICROSCOPYGPT_REF:-v2.0.0-atomgen}"
+MICROSCOPYGPT_REF="${MICROSCOPYGPT_REF:-v3.0.0-atomgen}"
 
 PYTHON_BIN="${PYTHON_BIN:-python3}"
 export PYTHON_BIN
