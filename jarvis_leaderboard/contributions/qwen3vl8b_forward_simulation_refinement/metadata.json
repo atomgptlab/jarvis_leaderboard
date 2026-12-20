@@ -4,7 +4,7 @@
     "date_submitted": "12-20-2026",
     "author_email": "crhysc@gmail.com",
     "database_version": "knc6/microscopygpt-c2db-stem (Hugging Face, train 3155 / test 352)",
-    "team_name": "Charles Rhys Campbell",
+    "team_name": "crhysc",
     "time_taken_seconds": {
         "AI-AtomGen-stem-c2db-test-rmse.csv.zip": "2096 (first proposals, sampled further proposals for the records that the simulation does not reproduce, and one correction, for 352 pictures, 1x NVIDIA GB10)"
     },
