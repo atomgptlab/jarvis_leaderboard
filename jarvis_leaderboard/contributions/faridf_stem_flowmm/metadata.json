@@ -2,7 +2,7 @@
     "model_name": "STEM-FlowMM (vision-conditioned crystal flow matching with differentiable forward-STEM guidance)",
     "project_url": "https://github.com/faridf/microscopygpt-stem-generative-tier100",
     "date_submitted": "12-20-2026",
-    "author_email": "",
+    "author_email": "Farid.fattahpour@gmail.com",
     "database_version": "10-26-2026",
     "team_name": "Farid Fattahpour",
     "language": "python",
