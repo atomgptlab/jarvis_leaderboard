@@ -855,6 +855,41 @@
             ],
             "dft_3d_uvvis_gamma.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1"
+            ],
+            "oqmd_diffract.json.zip": [
+                "https://doi.org/10.1007/s11837-013-0755-4",
+                "https://doi.org/10.1038/npjcompumats.2015.10",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
+            ],
+            "oqmd_diffract_a.json.zip": [
+                "https://doi.org/10.1007/s11837-013-0755-4",
+                "https://doi.org/10.1038/npjcompumats.2015.10",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
+            ],
+            "oqmd_diffract_b.json.zip": [
+                "https://doi.org/10.1007/s11837-013-0755-4",
+                "https://doi.org/10.1038/npjcompumats.2015.10",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
+            ],
+            "oqmd_diffract_c.json.zip": [
+                "https://doi.org/10.1007/s11837-013-0755-4",
+                "https://doi.org/10.1038/npjcompumats.2015.10",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
+            ],
+            "oqmd_diffract_alpha.json.zip": [
+                "https://doi.org/10.1007/s11837-013-0755-4",
+                "https://doi.org/10.1038/npjcompumats.2015.10",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
+            ],
+            "oqmd_diffract_beta.json.zip": [
+                "https://doi.org/10.1007/s11837-013-0755-4",
+                "https://doi.org/10.1038/npjcompumats.2015.10",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
+            ],
+            "oqmd_diffract_gamma.json.zip": [
+                "https://doi.org/10.1007/s11837-013-0755-4",
+                "https://doi.org/10.1038/npjcompumats.2015.10",
+                "https://doi.org/10.1021/acs.jpclett.4c03137"
             ]
         },
         "TextSummary": {
