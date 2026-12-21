@@ -240,7 +240,161 @@ def make_summary_table():
         file.write("\n".join(content))
 
 
+# Score cache. Each contribution file used to be scored up to ~9 times
+# per rebuild (once per page/table that lists it), and the AtomGen
+# StructureMatcher scoring dominates CI time. Results are memoized in
+# memory for the life of the process and, if the LB_SCORE_CACHE
+# environment variable names a directory, also on disk. The disk key is
+# a SHA-256 of the contribution csv, its metadata.json, the benchmark
+# zip, the scoring code and the key library versions, so any change to
+# any of them forces a rescore (a stale or forged score cannot be
+# served). In CI the directory is kept with actions/cache, not in git.
+SCORE_CACHE_VERSION = "1"
+_DEFAULT_CSV = (
+    "../contributions/alignn_model/"
+    "AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae"
+    ".csv.zip"
+)
+_score_mem_cache = {}
+_file_hash_cache = {}
+_scorer_hash = None
+
+
+def _file_sha256(path):
+    import hashlib
+
+    path = os.path.abspath(path)
+    st = os.stat(path)
+    sig = (st.st_size, st.st_mtime_ns)
+    hit = _file_hash_cache.get(path)
+    if hit is not None and hit[0] == sig:
+        return hit[1]
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    digest = h.hexdigest()
+    _file_hash_cache[path] = (sig, digest)
+    return digest
+
+
+def _get_scorer_hash():
+    global _scorer_hash
+    if _scorer_hash is None:
+        import hashlib
+        import inspect
+        import importlib.metadata as md
+
+        parts = [
+            SCORE_CACHE_VERSION,
+            inspect.getsource(_compute_metric_value),
+            inspect.getsource(mean_absolute_deviation),
+            json.dumps(scaling, sort_keys=True),
+        ]
+        for pkg in ["pymatgen", "jarvis-tools", "scikit-learn", "numpy"]:
+            try:
+                parts.append(pkg + "=" + md.version(pkg))
+            except Exception:
+                parts.append(pkg + "=?")
+        _scorer_hash = hashlib.sha256("\n".join(parts).encode()).hexdigest()
+    return _scorer_hash
+
+
+def _score_key(csv_path, metric):
+    import hashlib
+
+    fname = csv_path.split("/")[-1].split(".csv.zip")[0]
+    temp = fname.split("-")
+    bench = os.path.join(
+        root_dir,
+        "benchmarks",
+        temp[0],
+        temp[1],
+        temp[3] + "_" + temp[2] + ".json.zip",
+    )
+    meta = os.path.join(os.path.dirname(csv_path), "metadata.json")
+    rel = os.path.relpath(os.path.abspath(csv_path), root_dir)
+    parts = [
+        _get_scorer_hash(),
+        rel,
+        str(metric),
+        _file_sha256(csv_path),
+        _file_sha256(meta),
+        _file_sha256(bench),
+    ]
+    return hashlib.sha256("\n".join(parts).encode()).hexdigest()
+
+
+def _to_jsonable(v):
+    if isinstance(v, np.generic):
+        return v.item()
+    return v
+
+
 def get_metric_value(
+    csv_path=_DEFAULT_CSV,
+    plot_filename=None,
+    metric=None,
+):
+    """Score a contribution file, with memory and optional disk cache."""
+    if plot_filename is not None:
+        return _compute_metric_value(
+            csv_path=csv_path, plot_filename=plot_filename, metric=metric
+        )
+    mem_key = (os.path.abspath(csv_path), metric)
+    hit = _score_mem_cache.get(mem_key)
+    if hit is not None:
+        results, err = hit
+        if err is not None:
+            errors.append(err)
+        return dict(results)
+    cache_dir = os.environ.get("LB_SCORE_CACHE")
+    disk_path = None
+    if cache_dir:
+        try:
+            key = _score_key(csv_path, metric)
+            disk_path = os.path.join(cache_dir, key[:2], key + ".json")
+            if os.path.exists(disk_path):
+                with open(disk_path) as f:
+                    entry = json.load(f)
+                results = entry["results"]
+                try:  # mark as used; CI prunes entries unused for 30 days
+                    os.utime(disk_path)
+                except OSError:
+                    pass
+                results["csv_path"] = csv_path
+                err = entry["error"]
+                _score_mem_cache[mem_key] = (results, err)
+                if err is not None:
+                    err = [csv_path] + err[1:]
+                    errors.append(err)
+                return dict(results)
+        except Exception as exp:
+            print("Score cache read failed", csv_path, exp)
+            disk_path = None
+    n_err = len(errors)
+    results = _compute_metric_value(csv_path=csv_path, metric=metric)
+    err = errors[n_err] if len(errors) > n_err else None
+    _score_mem_cache[mem_key] = (results, err)
+    if disk_path is not None:
+        try:
+            entry = {
+                "results": {
+                    k: _to_jsonable(v) for k, v in results.items() if k != "df"
+                },
+                "error": err,
+            }
+            os.makedirs(os.path.dirname(disk_path), exist_ok=True)
+            tmp = disk_path + ".tmp%d" % os.getpid()
+            with open(tmp, "w") as f:
+                json.dump(entry, f)
+            os.replace(tmp, disk_path)
+        except Exception as exp:
+            print("Score cache write failed", csv_path, exp)
+    return dict(results)
+
+
+def _compute_metric_value(
     csv_path="../contributions/alignn_model/AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae.csv.zip",
     plot_filename=None,
     metric=None,

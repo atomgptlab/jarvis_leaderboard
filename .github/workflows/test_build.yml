@@ -13,6 +13,14 @@ jobs:
             os: ["ubuntu-latest"]
     steps:
       - uses: actions/checkout@v4
+      # Contribution scores keyed by content hashes (see get_metric_value
+      # in rebuild.py); only new or changed files are rescored. Pull
+      # requests can read but not overwrite the develop/main cache.
+      - uses: actions/cache@v4
+        with:
+          path: .lb_score_cache
+          key: lb-scores-v1-${{ github.run_id }}
+          restore-keys: lb-scores-v1-
       - uses: conda-incubator/setup-miniconda@v3
         with:
           activate-environment: test
@@ -29,7 +37,9 @@ jobs:
           echo 'CONDA LIST'
           conda list
           pip install pytest coverage==6.5.0 flake8
+          export LB_SCORE_CACHE=$GITHUB_WORKSPACE/.lb_score_cache
           coverage run -m pytest
+          find "$LB_SCORE_CACHE" -name '*.json' -mtime +30 -delete || true
           coverage report -m -i          
               
 

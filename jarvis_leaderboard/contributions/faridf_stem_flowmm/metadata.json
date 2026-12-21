@@ -1,0 +1,24 @@
+{
+    "model_name": "STEM-FlowMM (vision-conditioned crystal flow matching with differentiable forward-STEM guidance)",
+    "project_url": "https://github.com/faridf/microscopygpt-stem-generative-tier100",
+    "date_submitted": "12-20-2026",
+    "author_email": "Farid.fattahpour@gmail.com",
+    "database_version": "10-26-2026",
+    "team_name": "Farid Fattahpour",
+    "language": "python",
+    "os": "macOS",
+    "software_used": "python, torch==2.5.1, numpy==2.2.6, scipy==1.15.3, pandas==2.3.3, pyarrow==26.0.1, pillow==13.0.0, scikit-learn==1.10.0, jarvis-tools==2026.6.12, pymatgen-core==2026.12.15",
+    "hardware_used": "Mac mini (Apple M4, 10-core CPU, 10-core GPU, 16 GB RAM), PyTorch 2.5.1 MPS backend",
+    "git_url": [
+        "https://github.com/faridf/microscopygpt-stem-generative-tier100/tree/fd34cc59f68f3dae1215ba366c5626d3ea77ba07"
+    ],
+    "time_taken_seconds": {
+        "AI-AtomGen-stem-c2db-test-rmse.csv.zip": "",
+        "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": "",
+        "AI-AtomGen-stem_b-c2db-test-mae.csv.zip": "",
+        "AI-AtomGen-stem_c-c2db-test-mae.csv.zip": "",
+        "AI-AtomGen-stem_alpha-c2db-test-mae.csv.zip": "",
+        "AI-AtomGen-stem_beta-c2db-test-mae.csv.zip": "",
+        "AI-AtomGen-stem_gamma-c2db-test-mae.csv.zip": ""
+    }
+}

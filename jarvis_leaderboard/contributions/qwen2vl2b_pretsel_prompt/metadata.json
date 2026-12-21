@@ -1,10 +1,10 @@
 {
-    "model_name": "brezelstem",
+    "model_name": "qwen2vl2b_pretsel_prompt",
     "project_url": "https://github.com/OHANAN1/mic-hackathon_brezelstem",
     "date_submitted": "12-18-2026",
     "author_email": "boehmlou@usp.br",
     "database_version": "10-26-2026",
-    "team_name": "brezelstem",
+    "team_name": "BrezelSTEM",
     "language": "python",
     "os": "linux",
     "software_used": "jarvis-tools,torch,transformers,peft,pymatgen",
