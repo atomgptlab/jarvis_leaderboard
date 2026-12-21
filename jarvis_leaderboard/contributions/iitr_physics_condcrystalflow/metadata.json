@@ -1,7 +1,7 @@
 {
-  "model_name": "CondCrystalFlowV3-DualPoolRefV3",
+  "model_name": "CrystalFlowNet-V4.0-PureNeural",
   "team_name": "IIT Roorkee Physics (Ayush Kumar Pandey)",
-  "date_submitted": "12-20-2026",
+  "date_submitted": "12-21-2026",
   "author_email": "ayush_p@ph.iitr.ac.in",
   "database_version": "10-26-2026",
   "project_url": "https://github.com/akp0008/MicroscopyGPT",
@@ -11,14 +11,14 @@
   "language": "python",
   "os": "linux",
   "time_taken_seconds": {
-    "AI-AtomGen-stem-c2db-test-rmse.csv.zip": 157.76,
-    "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": 157.76,
-    "AI-AtomGen-stem_b-c2db-test-mae.csv.zip": 157.76,
-    "AI-AtomGen-stem_c-c2db-test-mae.csv.zip": 157.76,
-    "AI-AtomGen-stem_alpha-c2db-test-mae.csv.zip": 157.76,
-    "AI-AtomGen-stem_beta-c2db-test-mae.csv.zip": 157.76,
-    "AI-AtomGen-stem_gamma-c2db-test-mae.csv.zip": 157.76
+    "AI-AtomGen-stem-c2db-test-rmse.csv.zip": 184.93,
+    "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": 184.93,
+    "AI-AtomGen-stem_b-c2db-test-mae.csv.zip": 184.93,
+    "AI-AtomGen-stem_c-c2db-test-mae.csv.zip": 184.93,
+    "AI-AtomGen-stem_alpha-c2db-test-mae.csv.zip": 184.93,
+    "AI-AtomGen-stem_beta-c2db-test-mae.csv.zip": 184.93,
+    "AI-AtomGen-stem_gamma-c2db-test-mae.csv.zip": 184.93
   },
-  "software_used": "Python 3.12.11, torch==2.4.0, numpy==1.26.4, scipy==1.16.2, scikit-learn==1.7.2, pandas==2.3.3, Pillow==11.3.0, ase==3.26.0, jarvis-tools==2025.5.30, pymatgen==2025.10.7, pyarrow==21.0.0",
+  "software_used": "Python 3.12.11, torch==2.4.0, numpy==1.26.4, scipy==1.16.2, pandas==2.3.3, Pillow==11.3.0, ase==3.26.0, jarvis-tools==2025.5.30, pymatgen==2025.10.7, pyarrow==21.0.0",
   "hardware_used": "Intel(R) Xeon(R) Gold 6154 CPU @ 3.00GHz (72 vCPUs, 377 GiB RAM) + NVIDIA Quadro P2200 (5 GiB VRAM, FP32), Linux x86_64"
 }

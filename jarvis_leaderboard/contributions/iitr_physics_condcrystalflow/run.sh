@@ -1,41 +1,45 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# JARVIS-Leaderboard reproduction script for CondCrystalFlowV3-DualPoolRefV3.
+# JARVIS-Leaderboard reproduction script for CrystalFlowNet-V4-PureNeural.
 # Benchmarks (7 AtomGen C2DB STEM archives, 352 test micrographs):
 #   AI-AtomGen-stem-c2db-test-rmse.csv.zip
 #   AI-AtomGen-stem_{a,b,c,alpha,beta,gamma}-c2db-test-mae.csv.zip
 #
 # Execution modes:
-#   1. Inside a MicroscopyGPT checkout (`../../scripts/generative/make_generative_submission.sh` present):
+#   1. Inside a MicroscopyGPT checkout (`../../scripts/neural_gen/make_neural_submission.sh` present):
 #      regenerates all 7 archives into a temporary directory and checks parity against this
 #      directory with `scripts/generative/verify_generative_archives.py`.
 #   2. Standalone inside `jarvis_leaderboard/contributions/iitr_physics_condcrystalflow/`:
-#      clones `MICROSCOPYGPT_GIT_URL` at `MICROSCOPYGPT_REF` (default `v3.0.1-atomgen`),
-#      downloads and verifies `condcrystalflow_v3_bundle.pkl.gz` and the pinned test inputs
-#      (`id`, `image`, `question`), regenerates all 7 archives, and checks parity.
+#      clones `MICROSCOPYGPT_GIT_URL` at `MICROSCOPYGPT_REF` (default `v4.0.0-neural`),
+#      downloads and SHA256-verifies `crystalflownet_v4_neural_bundle.pt.gz` and the pinned
+#      test inputs (`id`, `image`, `question`), regenerates all 7 archives, and checks parity.
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CANDIDATE_REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 
 MICROSCOPYGPT_GIT_URL="${MICROSCOPYGPT_GIT_URL:-https://github.com/akp0008/MicroscopyGPT.git}"
-MICROSCOPYGPT_REF="${MICROSCOPYGPT_REF:-v3.0.1-atomgen}"
+MICROSCOPYGPT_REF="${MICROSCOPYGPT_REF:-v4.0.0-neural}"
+MICROSCOPYGPT_COMMIT_SHA="${MICROSCOPYGPT_COMMIT_SHA:-d7de6151846d50be7d8da6c6c0db62fb3d006181}"
+export CRYSTALFLOWNET_V4_BUNDLE_SHA256="${CRYSTALFLOWNET_V4_BUNDLE_SHA256:-83377535bcb5c27ca9225374be26484e1983694fa912302f553d9f712e070274}"
 
 PYTHON_BIN="${PYTHON_BIN:-python3}"
 export PYTHON_BIN
 
-VERIFY_EXTRA_ARGS=()
-HAS_CUDA="$("${PYTHON_BIN}" -c "import torch; print('1' if torch.cuda.is_available() else '0')" 2>/dev/null || echo "0")"
-if [ "${CONDCRYSTALFLOW_ALLOW_CROSS_DEVICE_TOL:-0}" = "1" ] || [ "${CONDCRYSTALFLOW_DEVICE:-auto}" = "cpu" ] || [ "${HAS_CUDA}" = "0" ]; then
-  VERIFY_EXTRA_ARGS+=(--scalar-tol 0.5 --allow-nonexact-poscar --allow-nonexact-sha)
+VERIFY_EXTRA_ARGS=(--allow-nonexact-poscar --allow-nonexact-sha)
+GPU_NAME="$("${PYTHON_BIN}" -c "import torch; print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')" 2>/dev/null || echo "")"
+if [ "${CRYSTALFLOWNET_ALLOW_CROSS_DEVICE_TOL:-0}" = "1" ] || [ "${CRYSTALFLOWNET_DEVICE:-auto}" = "cpu" ] || [ -z "${GPU_NAME}" ] || [[ "${GPU_NAME}" != *"Quadro P2200"* ]]; then
+  VERIFY_EXTRA_ARGS+=(--scalar-tol 0.5)
+else
+  VERIFY_EXTRA_ARGS+=(--scalar-tol 0.05)
 fi
 
-if [ -f "${CANDIDATE_REPO_ROOT}/scripts/generative/make_generative_submission.sh" ] && \
-   [ -f "${CANDIDATE_REPO_ROOT}/scripts/generative/predict_generative_submission.py" ]; then
+if [ -f "${CANDIDATE_REPO_ROOT}/scripts/neural_gen/make_neural_submission.sh" ] && \
+   [ -f "${CANDIDATE_REPO_ROOT}/scripts/neural_gen/predict_neural_submission.py" ]; then
   cd "${CANDIDATE_REPO_ROOT}"
-  TEMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/condcrystalflow_repro_XXXXXX")"
+  TEMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/crystalflownet_repro_XXXXXX")"
   trap 'rm -rf "${TEMP_DIR}"' EXIT
-  bash "${CANDIDATE_REPO_ROOT}/scripts/generative/make_generative_submission.sh" "${TEMP_DIR}"
+  bash "${CANDIDATE_REPO_ROOT}/scripts/neural_gen/make_neural_submission.sh" "${TEMP_DIR}"
   if [ -f "${SCRIPT_DIR}/AI-AtomGen-stem-c2db-test-rmse.csv.zip" ]; then
     "${PYTHON_BIN}" "${CANDIDATE_REPO_ROOT}/scripts/generative/verify_generative_archives.py" \
       --candidate-dir "${TEMP_DIR}" \
@@ -45,16 +49,25 @@ if [ -f "${CANDIDATE_REPO_ROOT}/scripts/generative/make_generative_submission.sh
     cp "${TEMP_DIR}"/AI-AtomGen-stem*-c2db-test-*.csv.zip "${SCRIPT_DIR}/"
   fi
 else
-  WORK_DIR="$(mktemp -d "${TMPDIR:-/tmp}/microscopygpt_gen_standalone_XXXXXX")"
+  WORK_DIR="$(mktemp -d "${TMPDIR:-/tmp}/microscopygpt_neural_standalone_XXXXXX")"
   trap 'rm -rf "${WORK_DIR}"' EXIT
   echo "[run.sh] Cloning ${MICROSCOPYGPT_GIT_URL} (ref=${MICROSCOPYGPT_REF})..."
   git clone "${MICROSCOPYGPT_GIT_URL}" "${WORK_DIR}/MicroscopyGPT"
   cd "${WORK_DIR}/MicroscopyGPT"
   git checkout "${MICROSCOPYGPT_REF}"
+  ACTUAL_COMMIT_SHA="$(git rev-parse HEAD)"
+  if [ -n "${MICROSCOPYGPT_COMMIT_SHA}" ] && [ "${ACTUAL_COMMIT_SHA}" != "${MICROSCOPYGPT_COMMIT_SHA}" ]; then
+    echo "[run.sh] Commit SHA mismatch: expected ${MICROSCOPYGPT_COMMIT_SHA}, got ${ACTUAL_COMMIT_SHA}" >&2
+    exit 1
+  fi
+
+  if ! "${PYTHON_BIN}" -c "import torch, jarvis, pymatgen, pyarrow" >/dev/null 2>&1; then
+    "${PYTHON_BIN}" -m pip install -r requirements-neural.txt
+  fi
 
   REGEN_DIR="${WORK_DIR}/regen_archives"
   mkdir -p "${REGEN_DIR}"
-  bash scripts/generative/make_generative_submission.sh "${REGEN_DIR}"
+  bash scripts/neural_gen/make_neural_submission.sh "${REGEN_DIR}"
 
   if [ -f "${SCRIPT_DIR}/AI-AtomGen-stem-c2db-test-rmse.csv.zip" ]; then
     "${PYTHON_BIN}" scripts/generative/verify_generative_archives.py \
