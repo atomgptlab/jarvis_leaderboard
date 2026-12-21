@@ -1,0 +1,18 @@
+{
+    "model_name": "Qwen3-VL-8B LoRA with textual iterative refinement against a forward STEM simulation",
+    "project_url": "https://github.com/crhysc/microscopygpt-stem-refinement",
+    "date_submitted": "12-20-2026",
+    "author_email": "crhysc@gmail.com",
+    "database_version": "knc6/microscopygpt-c2db-stem (Hugging Face, train 3155 / test 352)",
+    "team_name": "crhysc",
+    "time_taken_seconds": {
+        "AI-AtomGen-stem-c2db-test-rmse.csv.zip": "2491 (first proposals, sampled further proposals for the records that the simulation does not reproduce, and one correction, for 352 pictures, 1x NVIDIA GB10)"
+    },
+    "language": "python",
+    "os": "linux",
+    "software_used": "torch==2.14.1,transformers==4.57.1,peft==0.15.2,bitsandbytes==0.50.2,unsloth_zoo==2025.10.9,atomgpt (branch experiment-3-vision, commit 518b066c18063d53281c111f4de18ee9b8ae5b9b),numpy,scipy",
+    "hardware_used": "1x NVIDIA GB10 (aarch64)",
+    "git_url": [
+        "https://github.com/crhysc/microscopygpt-stem-refinement"
+    ]
+}
