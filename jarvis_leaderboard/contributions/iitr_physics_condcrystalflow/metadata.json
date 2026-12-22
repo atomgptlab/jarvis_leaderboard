@@ -6,11 +6,11 @@
   "database_version": "10-26-2026",
   "project_url": "https://github.com/akp0008/MicroscopyGPT",
   "git_url": [
-    "https://github.com/akp0008/MicroscopyGPT/tree/v5.0.1"
+    "https://github.com/akp0008/MicroscopyGPT/tree/v5.0.2"
   ],
   "language": "python",
   "os": "linux",
-  "validation_protocol": "Model development and selection used the training split (stratified and formula-disjoint 5-fold cross-validation across all 3,155 C2DB training structures; coordinate flow and c-axis checkpoints were fit on 10 folds of the 2,766-structure development subset and evaluated out-of-sample on the remaining 389 training structures). Earlier releases were evaluated on the official test set; the current checkpoint was frozen before its test evaluation. Results were computed locally with the official evaluator and await maintainer validation.",
+  "validation_protocol": "Model selection and out-of-fold validation used stratified and formula-disjoint 5-fold cross-validation across all 3,155 C2DB training structures (coordinate-flow and c-axis checkpoints fit on 10 folds of a 2,766-structure training subset and validated out-of-sample on the remaining 389 training structures). The checkpoint bundle was frozen before test evaluation; test results were computed locally with jarvis_leaderboard/rebuild.py and await maintainer validation.",
   "time_taken_seconds": {
     "AI-AtomGen-stem-c2db-test-rmse.csv.zip": 297.09,
     "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": 297.09,
