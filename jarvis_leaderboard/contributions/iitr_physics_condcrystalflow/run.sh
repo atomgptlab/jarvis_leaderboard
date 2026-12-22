@@ -1,27 +1,27 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# JARVIS-Leaderboard reproduction script for CrystalFlowNet-V4.1-PureNeural.
-# Benchmarks (7 AtomGen C2DB STEM archives, 352 test micrographs):
+# JARVIS-Leaderboard reproduction script for CrystalFlowNet-V5 (v5.0.0-neural).
+# Benchmarks (7 AI-AtomGen C2DB STEM archives, 352 test micrographs):
 #   AI-AtomGen-stem-c2db-test-rmse.csv.zip
 #   AI-AtomGen-stem_{a,b,c,alpha,beta,gamma}-c2db-test-mae.csv.zip
 #
 # Execution modes:
 #   1. Inside a MicroscopyGPT checkout (`../../scripts/neural_gen/make_neural_submission.sh` present):
-#      regenerates all 7 archives into a temporary directory and checks parity against this
-#      directory with `scripts/generative/verify_generative_archives.py`.
+#      regenerates all 7 archives into a temporary directory and compares them against this
+#      directory (`contributions/iitr_physics_condcrystalflow`) using `verify_generative_archives.py`.
 #   2. Standalone inside `jarvis_leaderboard/contributions/iitr_physics_condcrystalflow/`:
-#      clones `MICROSCOPYGPT_GIT_URL` at `MICROSCOPYGPT_REF` (default `v4.1.0-neural`),
-#      downloads and SHA256-verifies `crystalflownet_v41_neural_bundle.pt.gz` and the pinned
-#      test inputs (`id`, `image`, `question`), regenerates all 7 archives, and checks parity.
+#      clones `MICROSCOPYGPT_GIT_URL` at `MICROSCOPYGPT_REF` (default `v5.0.0-neural`),
+#      downloads and SHA-256 checks `crystalflownet_v5_neural_bundle.pt.gz` and the test inputs (`id`, `image`, `question`),
+#      regenerates all 7 archives, and compares them against `SCRIPT_DIR`.
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CANDIDATE_REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 
 MICROSCOPYGPT_GIT_URL="${MICROSCOPYGPT_GIT_URL:-https://github.com/akp0008/MicroscopyGPT.git}"
-MICROSCOPYGPT_REF="${MICROSCOPYGPT_REF:-v4.1.0-neural}"
-MICROSCOPYGPT_COMMIT_SHA="${MICROSCOPYGPT_COMMIT_SHA:-98779d36ad056cec5dbda2b01101ec6326e27e9a}"
-export CRYSTALFLOWNET_V4_BUNDLE_SHA256="${CRYSTALFLOWNET_V4_BUNDLE_SHA256:-bce7c4914d58e6f48602de78469ef972d91addb482dca5969c905d7711b20e47}"
+MICROSCOPYGPT_REF="${MICROSCOPYGPT_REF:-v5.0.0-neural}"
+MICROSCOPYGPT_COMMIT_SHA="${MICROSCOPYGPT_COMMIT_SHA:-fab2527c224d82d4bcadbfbe963080002c430b1e}"
+export CRYSTALFLOWNET_V5_BUNDLE_SHA256="${CRYSTALFLOWNET_V5_BUNDLE_SHA256:-54176b1059d96a61e481695180fe0c5df31a5910cc6024e42214726e66ec6d53}"
 
 PYTHON_BIN="${PYTHON_BIN:-python3}"
 export PYTHON_BIN
@@ -35,9 +35,9 @@ else
 fi
 
 if [ -f "${CANDIDATE_REPO_ROOT}/scripts/neural_gen/make_neural_submission.sh" ] && \
-   [ -f "${CANDIDATE_REPO_ROOT}/scripts/neural_gen/predict_neural_submission.py" ]; then
+   [ -f "${CANDIDATE_REPO_ROOT}/scripts/neural_gen/predict_v5_submission.py" ]; then
   cd "${CANDIDATE_REPO_ROOT}"
-  TEMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/crystalflownet_repro_XXXXXX")"
+  TEMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/crystalflownet_v5_repro_XXXXXX")"
   trap 'rm -rf "${TEMP_DIR}"' EXIT
   bash "${CANDIDATE_REPO_ROOT}/scripts/neural_gen/make_neural_submission.sh" "${TEMP_DIR}"
   if [ -f "${SCRIPT_DIR}/AI-AtomGen-stem-c2db-test-rmse.csv.zip" ]; then
@@ -49,7 +49,7 @@ if [ -f "${CANDIDATE_REPO_ROOT}/scripts/neural_gen/make_neural_submission.sh" ] 
     cp "${TEMP_DIR}"/AI-AtomGen-stem*-c2db-test-*.csv.zip "${SCRIPT_DIR}/"
   fi
 else
-  WORK_DIR="$(mktemp -d "${TMPDIR:-/tmp}/microscopygpt_neural_standalone_XXXXXX")"
+  WORK_DIR="$(mktemp -d "${TMPDIR:-/tmp}/microscopygpt_v5_standalone_XXXXXX")"
   trap 'rm -rf "${WORK_DIR}"' EXIT
   echo "[run.sh] Cloning ${MICROSCOPYGPT_GIT_URL} (ref=${MICROSCOPYGPT_REF})..."
   git clone "${MICROSCOPYGPT_GIT_URL}" "${WORK_DIR}/MicroscopyGPT"

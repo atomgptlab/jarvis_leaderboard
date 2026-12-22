@@ -1,24 +1,24 @@
 {
-  "model_name": "CrystalFlowNet-V4.1-PureNeural",
+  "model_name": "CrystalFlowNet-V5",
   "team_name": "IIT Roorkee Physics (Ayush Kumar Pandey)",
   "date_submitted": "12-22-2026",
   "author_email": "ayush_p@ph.iitr.ac.in",
   "database_version": "10-26-2026",
   "project_url": "https://github.com/akp0008/MicroscopyGPT",
   "git_url": [
-    "https://github.com/akp0008/MicroscopyGPT/tree/v4.1.0-neural"
+    "https://github.com/akp0008/MicroscopyGPT/tree/v5.0.0-neural"
   ],
   "language": "python",
   "os": "linux",
-  "validation_protocol": "Strict blind test-quarantine: 100% of neural architectures, epoch checkpoints (fixed-schedule cosine EMA), Product-of-Experts ensemble weights, forward-STEM coordinate refinement settings, and closed-loop 3D physics rescoring gates were selected exclusively via nested 10-fold cross-validation on the training split (stratified rep_folds and formula-disjoint group_folds, n=2766), with zero test-split checkpoint monitoring or test-guided hyperparameter selection, followed by a single post-freeze official evaluation.",
+  "validation_protocol": "Model development and selection used the training split (stratified and formula-disjoint 5-fold cross-validation across all 3,155 training structures, after architecture gating on dev_train n=2,766 and held-aside training subset audit_ids n=389). Earlier releases were evaluated on the official test set; v5.0 was frozen before its own test evaluation. Results were computed locally with the official evaluator and await maintainer validation.",
   "time_taken_seconds": {
-    "AI-AtomGen-stem-c2db-test-rmse.csv.zip": 239.80,
-    "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": 239.80,
-    "AI-AtomGen-stem_b-c2db-test-mae.csv.zip": 239.80,
-    "AI-AtomGen-stem_c-c2db-test-mae.csv.zip": 239.80,
-    "AI-AtomGen-stem_alpha-c2db-test-mae.csv.zip": 239.80,
-    "AI-AtomGen-stem_beta-c2db-test-mae.csv.zip": 239.80,
-    "AI-AtomGen-stem_gamma-c2db-test-mae.csv.zip": 239.80
+    "AI-AtomGen-stem-c2db-test-rmse.csv.zip": 297.09,
+    "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": 297.09,
+    "AI-AtomGen-stem_b-c2db-test-mae.csv.zip": 297.09,
+    "AI-AtomGen-stem_c-c2db-test-mae.csv.zip": 297.09,
+    "AI-AtomGen-stem_alpha-c2db-test-mae.csv.zip": 297.09,
+    "AI-AtomGen-stem_beta-c2db-test-mae.csv.zip": 297.09,
+    "AI-AtomGen-stem_gamma-c2db-test-mae.csv.zip": 297.09
   },
   "software_used": "Python 3.12.11, torch==2.4.0, numpy==1.26.4, scipy==1.16.2, pandas==2.3.3, Pillow==11.3.0, ase==3.26.0, jarvis-tools==2025.5.30, pymatgen==2025.10.7, pyarrow==21.0.0",
   "hardware_used": "Intel(R) Xeon(R) Gold 6154 CPU @ 3.00GHz (72 vCPUs, 377 GiB RAM) + NVIDIA Quadro P2200 (5 GiB VRAM, FP32), Linux x86_64"
