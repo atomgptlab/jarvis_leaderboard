@@ -3,7 +3,7 @@
 # DiffractGPT inverse model: formula + powder XRD pattern image -> crystal structure.
 # Base model: unsloth/Qwen3-VL-8B-Instruct, QLoRA fine-tuned; greedy decoding on the test split.
 # Code: https://github.com/atomgptlab/atomgpt
-# Dataset: https://huggingface.co/datasets/knc6/characterizationbench (dft_3d_diffract-image)
+# Dataset: https://huggingface.co/datasets/knc6/diffractgpt_dft_image (train / test splits)
 set -e
 NAME=diffractgpt_qwen3vl_8b
 PROBE=diffract
