@@ -1,17 +1,15 @@
 #!/bin/bash
-# CharacterizationBench AtomGen contribution: diffractgpt_mistral7b
-# DiffractGPT inverse model: formula + powder XRD pattern (text) -> crystal structure.
-# Base model: unsloth/mistral-7b, QLoRA fine-tuned; greedy decoding on the test split.
+# JARVIS-Leaderboard AtomGen contribution: diffractgpt_mistral7b (dft_3d_diffract)
+# DiffractGPT inverse model: formula + powder XRD pattern (2-theta peaks as text) -> crystal structure.
+# Base model: unsloth/mistral-7b + LoRA adapter model_mistral7b from
+#   https://huggingface.co/knc6/diffractgpt_dft_models
+# Dataset: https://huggingface.co/datasets/knc6/diffractgpt_dft
+#   (8,152 test structures = leaderboard dft_3d_diffract test set)
 # Code: https://github.com/atomgptlab/atomgpt
-# Dataset: https://huggingface.co/datasets/knc6/diffractgpt_dft (train.json / val.json = test)
+# Needs one GPU; pip install torch transformers peft datasets huggingface_hub jarvis-tools
 set -e
-NAME=diffractgpt_mistral7b
-PROBE=diffract
-# 1) generate structures for the held-out test split
-python eval_spectra.py --adapter $NAME/final --base unsloth/mistral-7b \
-    --data data/$PROBE --output runs/$NAME
-# 2) score and write AI-AtomGen-diffract*-dft_3d-test-*.csv.zip
-python make_atomgen.py --probe $PROBE --dataset dft_3d \
-    --repo jarvis_leaderboard --test data/$PROBE/test.json \
-    --method $NAME --gen runs/$NAME/gen_greedy.json \
-    --base-model unsloth/mistral-7b
+cd "$(dirname "$0")"
+# 1) greedy generation for the 8,152 test structures (resumes if interrupted)
+python eval_diffractgpt.py --model model_mistral7b --output gen_greedy.json
+# 2) write the seven AI-AtomGen-diffract*-dft_3d-test-*.csv.zip files
+python make_csvs.py --gen gen_greedy.json --out .
