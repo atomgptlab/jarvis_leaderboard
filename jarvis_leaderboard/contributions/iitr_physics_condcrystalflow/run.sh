@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# JARVIS-Leaderboard reproduction script for CrystalFlowNet-V4-PureNeural.
+# JARVIS-Leaderboard reproduction script for CrystalFlowNet-V4.1-PureNeural.
 # Benchmarks (7 AtomGen C2DB STEM archives, 352 test micrographs):
 #   AI-AtomGen-stem-c2db-test-rmse.csv.zip
 #   AI-AtomGen-stem_{a,b,c,alpha,beta,gamma}-c2db-test-mae.csv.zip
@@ -11,17 +11,17 @@ set -euo pipefail
 #      regenerates all 7 archives into a temporary directory and checks parity against this
 #      directory with `scripts/generative/verify_generative_archives.py`.
 #   2. Standalone inside `jarvis_leaderboard/contributions/iitr_physics_condcrystalflow/`:
-#      clones `MICROSCOPYGPT_GIT_URL` at `MICROSCOPYGPT_REF` (default `v4.0.0-neural`),
-#      downloads and SHA256-verifies `crystalflownet_v4_neural_bundle.pt.gz` and the pinned
+#      clones `MICROSCOPYGPT_GIT_URL` at `MICROSCOPYGPT_REF` (default `v4.1.0-neural`),
+#      downloads and SHA256-verifies `crystalflownet_v41_neural_bundle.pt.gz` and the pinned
 #      test inputs (`id`, `image`, `question`), regenerates all 7 archives, and checks parity.
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CANDIDATE_REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 
 MICROSCOPYGPT_GIT_URL="${MICROSCOPYGPT_GIT_URL:-https://github.com/akp0008/MicroscopyGPT.git}"
-MICROSCOPYGPT_REF="${MICROSCOPYGPT_REF:-v4.0.0-neural}"
-MICROSCOPYGPT_COMMIT_SHA="${MICROSCOPYGPT_COMMIT_SHA:-d7de6151846d50be7d8da6c6c0db62fb3d006181}"
-export CRYSTALFLOWNET_V4_BUNDLE_SHA256="${CRYSTALFLOWNET_V4_BUNDLE_SHA256:-83377535bcb5c27ca9225374be26484e1983694fa912302f553d9f712e070274}"
+MICROSCOPYGPT_REF="${MICROSCOPYGPT_REF:-v4.1.0-neural}"
+MICROSCOPYGPT_COMMIT_SHA="${MICROSCOPYGPT_COMMIT_SHA:-98779d36ad056cec5dbda2b01101ec6326e27e9a}"
+export CRYSTALFLOWNET_V4_BUNDLE_SHA256="${CRYSTALFLOWNET_V4_BUNDLE_SHA256:-bce7c4914d58e6f48602de78469ef972d91addb482dca5969c905d7711b20e47}"
 
 PYTHON_BIN="${PYTHON_BIN:-python3}"
 export PYTHON_BIN
