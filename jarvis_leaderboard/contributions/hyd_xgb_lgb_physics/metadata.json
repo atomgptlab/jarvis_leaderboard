@@ -1,0 +1,18 @@
+{
+  "model_name": "hyd_xgb_lgb_physics",
+  "project_url": "https://github.com/YMG912/jarvis-leaderboard-atomgpt/tree/hyd-magmom-xgboost-772/jarvis_leaderboard/contributions/hyd_xgb_lgb_physics",
+  "date_submitted": "12-19-2026",
+  "team_name": "hyd-team",
+  "author_email": "324922604+YMG912@users.noreply.github.com",
+  "language": "Python",
+  "os": "Windows and Linux",
+  "database_version": "12-12-2022",
+  "software_used": "Python 3.12, XGBoost 3.4.1, LightGBM 4.6.0, matminer 0.10.1, pymatgen 2026.10.24, spglib 2.8.0, NumPy 2.5.4",
+  "hardware_used": "NVIDIA A100-SXM4-80GB for XGBoost training, CPU for LightGBM training and inference",
+  "time_taken_seconds": {
+    "AI-SinglePropertyClass-magmom_oszicar-dft_3d-test-acc.csv.zip": 22.356
+  },
+  "git_url": [
+    "https://github.com/YMG912/jarvis-leaderboard-atomgpt"
+  ]
+}
