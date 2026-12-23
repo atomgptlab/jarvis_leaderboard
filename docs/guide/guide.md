@@ -270,5 +270,5 @@ You can also email Kamal Choudhary if needed (kamal.choudhary@nist.gov). However
 <a name="license"></a>
 # License
 
-   This template is served under the NIST license.  
+   This project is licensed under the Apache License 2.0.  
    Read the [LICENSE] file for more info.

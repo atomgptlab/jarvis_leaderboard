@@ -1,4 +1,4 @@
-[LICENSE]: https://github.com/atomgptlab/jarvis/blob/master/LICENSE.rst
+[LICENSE]: https://github.com/atomgptlab/jarvis_leaderboard/blob/main/LICENSE
 
 
 <style>
@@ -224,5 +224,5 @@ Click on the entries in the Benchmark column. You'll be able to see performance 
 <a name="license"></a>
 # License
 
-   This template is served under the NIST license.  
+   This project is licensed under the Apache License 2.0.  
    Read the [LICENSE] file for more info.

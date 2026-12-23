@@ -101,4 +101,4 @@ For questions or concerns, raise an [issue on GitHub](https://github.com/atomgpt
 [JARVIS-Leaderboard: a large scale benchmark of materials design methods](https://www.nature.com/articles/s41524-024-01259-w)
 
 ## License
-This template is served under the NIST license. Read the [LICENSE] file for more info.
+This project is licensed under the Apache License 2.0. Read the [LICENSE] file for more info.
