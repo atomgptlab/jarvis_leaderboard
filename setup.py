@@ -9,6 +9,7 @@ setuptools.setup(
     author="Kamal Choudhary",
     author_email="kamal.choudhary@nist.gov",
     description="jarvis_leaderboard",
+    license="Apache-2.0",
     install_requires=[
         "numpy>=1.19.5",
         "scipy>=1.6.3",
@@ -55,7 +56,7 @@ setuptools.setup(
     # packages=setuptools.find_packages(exclude=["*/AI/MLFF/*","jarvis_leaderboard/contributions/*/*csv.zip","*.md"]),
     classifiers=[
         "Programming Language :: Python :: 3",
-        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License",
         "Operating System :: OS Independent",
     ],
     python_requires=">=3.8",
