@@ -84,7 +84,8 @@
         "ES-SinglePropertyPrediction-bulk_modulus_JVASP_963_Pd-dft_3d-test-mae.csv.zip": "",
         "ES-SinglePropertyPrediction-bulk_modulus_JVASP_984_Rh-dft_3d-test-mae.csv.zip": "",
         "ES-SinglePropertyPrediction-cubic_lattice_param_a-dft_3d-test-mae.csv.zip": "",
-        "ES-SinglePropertyPrediction-ef-vacancydb-test-mae.csv.zip": ""
+        "ES-SinglePropertyPrediction-ef-vacancydb-test-mae.csv.zip": "",
+        "ES-SinglePropertyPrediction-density-sciglass_amorph-test-mae.csv.zip": ""
     },
     "language": "python",
     "os": "linux",
