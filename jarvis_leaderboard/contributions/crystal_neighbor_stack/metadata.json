@@ -1,0 +1,18 @@
+{
+    "model_name": "crystal_neighbor_stack",
+    "team_name": "CreamBee25 and collaborators",
+    "author_email": "266311277+CreamBee25@users.noreply.github.com",
+    "date_submitted": "12-21-2026",
+    "database_version": "12-12-2022",
+    "project_url": "https://github.com/CreamBee25/jarvis_leaderboard/tree/crystal-neighbor-stack/jarvis_leaderboard/contributions/crystal_neighbor_stack",
+    "git_url": ["https://github.com/CreamBee25/jarvis_leaderboard/tree/crystal-neighbor-stack/jarvis_leaderboard/contributions/crystal_neighbor_stack"],
+    "time_taken_seconds": {
+        "AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae.csv.zip": "2.97",
+        "AI-SinglePropertyPrediction-optb88vdw_bandgap-dft_3d-test-mae.csv.zip": "2.97"
+    },
+    "timing_scope": "One shared CPU replay of both tasks from cached first-stage predictions and geometry. Excludes base training and feature generation.",
+    "language": "Python",
+    "os": "Windows",
+    "software_used": "NumPy, pandas, SciPy (second stage), pymatgen (optional geometry rebuild), PyTorch and XGBoost (upstream predictors)",
+    "hardware_used": "Intel Core i9-14900HX for second-stage fitting and inference"
+}
