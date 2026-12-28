@@ -1,0 +1,15 @@
+{
+  "model_name": "CrystVarPro-DualViewL1",
+  "team_name": "IIT Roorkee Physics (Ayush Kumar Pandey)",
+  "date_submitted": "12-19-2026",
+  "author_email": "ayush_p@ph.iitr.ac.in",
+  "project_url": "https://github.com/akp0008/MicroscopyGPT",
+  "git_url": [
+    "https://github.com/akp0008/MicroscopyGPT"
+  ],
+  "time_taken_seconds": {
+    "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": 578.05
+  },
+  "software_used": "Python 3.8.10, numpy==1.24.1, scipy==1.10.1, scikit-learn==1.3.2, pandas==1.5.2, Pillow==7.0.0, ase==3.22.1 (pure CPU, trained strictly from scratch, zero external pretrained weights)",
+  "hardware_used": "Intel(R) Xeon(R) Gold 6154 CPU @ 3.00GHz (72 vCPUs, 377 GiB RAM, Linux x86_64, CPU-only)"
+}
