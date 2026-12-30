@@ -1,0 +1,22 @@
+{
+  "model_name": "microscopygpt_qwen3vl_ensemble_forward_simulation_refinement",
+  "project_url": "https://github.com/rscbose21/jarvis_leaderboard",
+  "date_submitted": "12-24-2026",
+  "author_email": "rscbose.21@gmail.com",
+  "database_version": "c2db",
+  "team_name": "Rapaka",
+  "time_taken_seconds": {
+    "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": 3600,
+    "AI-AtomGen-stem_b-c2db-test-mae.csv.zip": 3600,
+    "AI-AtomGen-stem_c-c2db-test-mae.csv.zip": 3600,
+    "AI-AtomGen-stem_alpha-c2db-test-mae.csv.zip": 3600,
+    "AI-AtomGen-stem_beta-c2db-test-mae.csv.zip": 3600,
+    "AI-AtomGen-stem_gamma-c2db-test-mae.csv.zip": 3600,
+    "AI-AtomGen-stem-c2db-test-rmse.csv.zip": 3600
+  },
+  "language": "python",
+  "os": "linux",
+  "software_used": "torch, unsloth, transformers, peft, trl, numpy, pillow",
+  "hardware_used": "CloudRift H200 141GB, RTX 5090 32GB and L40S 48GB",
+  "git_url": ["https://github.com/rscbose21/jarvis_leaderboard"]
+}
