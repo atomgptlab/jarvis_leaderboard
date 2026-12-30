@@ -1,0 +1,106 @@
+{
+  "ph_heat_capacity": {
+    "enrich": false,
+    "variants": [
+      [
+        "regression_l1",
+        40,
+        601,
+        390,
+        "direct",
+        0.065
+      ],
+      [
+        "regression",
+        32,
+        212,
+        410,
+        "deficit",
+        0.065
+      ],
+      [
+        "regression_l1",
+        31,
+        704,
+        500,
+        "deficit",
+        0.065
+      ],
+      [
+        "regression",
+        37,
+        892,
+        480,
+        "direct",
+        0.065
+      ]
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "rounding": 0
+  },
+  "kpoint_length_unit": {
+    "enrich": true,
+    "variants": [
+      [
+        "regression",
+        47,
+        623,
+        410,
+        "log",
+        0.068
+      ]
+    ],
+    "weights": [
+      1
+    ],
+    "rounding": 1
+  },
+  "encut": {
+    "enrich": true,
+    "variants": [
+      [
+        "regression_l1",
+        48,
+        212,
+        370,
+        "log",
+        0.068
+      ]
+    ],
+    "weights": [
+      1
+    ],
+    "rounding": 1
+  },
+  "spillage": {
+    "enrich": true,
+    "variants": [
+      [
+        "regression_l1",
+        31,
+        781,
+        270,
+        "direct",
+        0.08
+      ],
+      [
+        "regression",
+        31,
+        516,
+        270,
+        "sqrt",
+        0.08
+      ]
+    ],
+    "weights": [
+      1,
+      1
+    ],
+    "rounding": 0
+  }
+}
