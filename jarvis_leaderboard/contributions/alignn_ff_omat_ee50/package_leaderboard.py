@@ -55,7 +55,7 @@ def load_zip_json(path):
 
 
 def is_translation(n, frac, numbers, lat, tol=0.02):
-    """True if shifting every atom by fractional vector n maps the crystal onto itself."""
+    """True if shifting all atoms by n maps the crystal onto itself."""
     shifted = (frac + n) % 1.0
     for f, z in zip(shifted, numbers):
         d = frac - f
@@ -67,7 +67,7 @@ def is_translation(n, frac, numbers, lat, tol=0.02):
 
 
 def stored_in_conventional(stored):
-    """Fractional matrix N (rows: stored-cell vectors in the conventional basis)."""
+    """Fractional matrix N (rows: stored-cell vectors, conventional basis)."""
     conv = stored.get_conventional_atoms
     lc = np.array(conv.lattice_mat)
     ls = np.array(stored.lattice_mat)
