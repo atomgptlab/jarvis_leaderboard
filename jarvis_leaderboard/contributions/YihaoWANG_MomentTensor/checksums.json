@@ -1,0 +1,14 @@
+{
+  "Cu_test.json": "1805a315ce8d0ce4a18bb761df4c4f619909ce114d598d426015d0071edc98c2",
+  "Cu_training.json": "9a427b8e21c10d410bc139e98a5bf69c10ca1cdb208d383819cebf4f4be0992f",
+  "Ge_test.json": "737ea6159c9dd27ebee7fb8ffae22f15e20466884927771248ca4f5b2cd3f093",
+  "Ge_training.json": "43dee02009a5167f94c7aafce19051222bcfc328c46181750cc2a2018187ca00",
+  "Li_test.json": "554d0ce60b35a07b357be3a80bf04f68eb8fc97b5a88328caf08c860b5e9b260",
+  "Li_training.json": "1cac01475c5a4fb85771ee1fd23366a6b8abfb9891e0c9e088b6e37228e147b3",
+  "Mo_test.json": "68169e2927c2115daa2f504805fcb9548ee65daf2dd015428807ba92f8e13bb8",
+  "Mo_training.json": "b13305fca0d0d2631ab080c8fcf13c743ee79a911712fb65a34ca88fadf09f9a",
+  "Ni_test.json": "dccbfa14ddff5d1d35f658c48b68f6b431f95496a5261ef8b8f4d1d41e36008a",
+  "Ni_training.json": "4257d8e15ba70c407dca7c89bddf2d1d698517a47ab87d2246008a3151be7bba",
+  "Si_test.json": "d452b30a89f23bff76f7cc529b7b6c2d159ea81ccd5a4599fb1a18207654fa91",
+  "Si_training.json": "ae6d4b0a65b00e0fcf7ba0a6fad366716710d2f0d21d70199203089c6866b500"
+}
