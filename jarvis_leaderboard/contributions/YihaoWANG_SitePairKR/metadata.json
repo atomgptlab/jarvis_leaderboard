@@ -1,0 +1,18 @@
+{
+  "model_name": "SitePair-KR",
+  "team_name": "Yihao WANG",
+  "author_email": "286325870+WangYihao-Nik@users.noreply.github.com",
+  "project_url": "https://github.com/WangYihao-Nik",
+  "git_url": [
+    "https://github.com/atomgptlab/jarvis_leaderboard/tree/develop/jarvis_leaderboard/contributions/YihaoWANG_SitePairKR"
+  ],
+  "date_submitted": "12-30-2026",
+  "language": "Python",
+  "os": "Windows",
+  "software_used": "Python 3.14.6, NumPy 2.4.6",
+  "hardware_used": "CPU, single thread",
+  "time_taken_seconds": {
+    "AI-SinglePropertyPrediction-magnetic_moment-mag2d_chem-test-mae.csv.zip": 3.6
+  },
+  "notes": "Formula-only model. A symmetric substitution-site similarity combines transition-metal identity, periodic group and the two unordered p-block sites. Four residual-weighted solves reduce sensitivity to outliers. One overlapping training composition was removed. All 46 official test IDs retained. Run bash run.sh to check predictions, or to regenerate the archive if absent."
+}
