@@ -1,0 +1,21 @@
+{
+  "model_name": "ValenceVote",
+  "team_name": "Yihao WANG",
+  "author_email": "286325870+WangYihao-Nik@users.noreply.github.com",
+  "project_url": "https://github.com/WangYihao-Nik",
+  "git_url": [
+    "https://github.com/atomgptlab/jarvis_leaderboard/tree/develop/jarvis_leaderboard/contributions/YihaoWANG_ValenceVote"
+  ],
+  "date_submitted": "12-30-2026",
+  "language": "Python",
+  "os": "Windows",
+  "software_used": "Python 3.14.6, NumPy 2.4.6, SciPy 1.18.1, scikit-learn 1.9.1, LightGBM 4.7.0",
+  "hardware_used": "CPU, one thread",
+  "time_taken_seconds": {
+    "AI-SinglePropertyClass-mbj_bandgap-dft_3d-test-acc.csv.zip": 17.83,
+    "AI-SinglePropertyClass-optb88vdw_bandgap-dft_3d-test-acc.csv.zip": 14.28,
+    "AI-SinglePropertyClass-p_Seebeck-dft_3d-test-acc.csv.zip": 8.06,
+    "AI-SinglePropertyClass-slme-dft_3d-test-acc.csv.zip": 16.78
+  },
+  "notes": "Composition, valence counts, lattice geometry and periodic neighbor features. Model and threshold selected on validation data. Refitted on train and validation after removing test overlaps by ID, rounded structure and descriptor signature. Times exclude the shared 36.70 s descriptor calculation. Install requirements.txt and run bash run.sh to reproduce."
+}
