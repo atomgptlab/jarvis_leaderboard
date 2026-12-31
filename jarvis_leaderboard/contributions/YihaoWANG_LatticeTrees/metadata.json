@@ -1,0 +1,21 @@
+{
+  "model_name": "LatticeTrees",
+  "team_name": "Yihao WANG",
+  "author_email": "286325870+WangYihao-Nik@users.noreply.github.com",
+  "project_url": "https://github.com/WangYihao-Nik",
+  "git_url": [
+    "https://github.com/atomgptlab/jarvis_leaderboard/tree/develop/jarvis_leaderboard/contributions/YihaoWANG_LatticeTrees"
+  ],
+  "date_submitted": "12-30-2026",
+  "language": "Python",
+  "os": "Windows",
+  "software_used": "Python 3.14.6, NumPy 2.4.6, SciPy 1.18.1, scikit-learn 1.9.1, LightGBM 4.7.0",
+  "hardware_used": "CPU, one thread",
+  "time_taken_seconds": {
+    "AI-SinglePropertyPrediction-encut-dft_3d-test-mae.csv.zip": 19.18,
+    "AI-SinglePropertyPrediction-kpoint_length_unit-dft_3d-test-mae.csv.zip": 18.74,
+    "AI-SinglePropertyPrediction-ph_heat_capacity-dft_3d-test-mae.csv.zip": 24.78,
+    "AI-SinglePropertyPrediction-spillage-dft_3d-test-mae.csv.zip": 8.27
+  },
+  "notes": "Composition, cell geometry and periodic neighbor descriptors. Each target is fitted separately after removing matching IDs, rounded cells and descriptor vectors from the combined training and validation pool. Fit times exclude a shared 63.06 second structure pass. Install requirements.txt and run bash run.sh for a complete replay."
+}
