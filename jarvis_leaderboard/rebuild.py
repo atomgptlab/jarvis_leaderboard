@@ -618,6 +618,32 @@ def _compute_metric_value(
         ]
         results["res"] = round(scores, 4)
         print("rouge scores", scores)
+    if metric == "ccrmsd" and subcat == "AtomGen":
+        # ccRMSD (atombench): per structure the L-inf distance between the
+        # AMD_100 vectors of generated and reference structure, per model
+        # sqrt(mean d^2). Unlike StructureMatcher RMS it works for
+        # disordered (amorphous) cells. Empty/unparsable outputs are skipped.
+        from jarvis_leaderboard.amd_metric import amd_np
+
+        dists = []
+        for m, mm in df.iterrows():
+            pred = mm["prediction"]
+            if not isinstance(pred, str) or not pred.strip():
+                continue
+            try:
+                a_t = Poscar.from_string(
+                    mm["actual"].replace("\\n", "\n")
+                ).atoms
+                a_p = Poscar.from_string(pred.replace("\\n", "\n")).atoms
+                d = np.abs(
+                    amd_np(a_p.lattice_mat, a_p.frac_coords)
+                    - amd_np(a_t.lattice_mat, a_t.frac_coords)
+                ).max()
+            except Exception:
+                continue
+            if np.isfinite(d):
+                dists.append(d)
+        results["res"] = round(float(np.sqrt(np.mean(np.square(dists)))), 4)
     if metric == "rmse" and subcat == "AtomGen":
         print("AtomGen", df)
         from pymatgen.analysis.structure_matcher import StructureMatcher

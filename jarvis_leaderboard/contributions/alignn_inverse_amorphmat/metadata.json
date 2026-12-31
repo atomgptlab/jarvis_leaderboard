@@ -1,5 +1,5 @@
 {
-    "project_url": "https://doi.org/10.6084/m9.figshare.35492209",
+    "project_url": "https://arxiv.org/abs/2612.47486",
     "date_submitted": "12-24-2026",
     "author_email": "kchoudh2@jhu.edu",
     "database_version": "AmorphMat aff80 split",
@@ -13,6 +13,7 @@
     "model_name": "ALIGNN-Inverse (ALIGNN-CSP diffusion, AmorphMat)",
     "software_used": "jarvis-tools,torch,alignn",
     "time_taken_seconds": {
-        "AI-AtomGen-density-amorphmat-test-mae.csv.zip": ""
+        "AI-AtomGen-density-amorphmat-test-mae.csv.zip": "",
+        "AI-AtomGen-structure-amorphmat-test-ccrmsd.csv.zip": ""
     }
 }

@@ -941,7 +941,12 @@
                 "https://doi.org/10.1038/s41524-020-00440-1"
             ],
             "amorphmat_density.json.zip": [
-                "https://github.com/atomgptlab/amorphousmat"
+                "https://github.com/atomgptlab/amorphousmat",
+                "https://arxiv.org/abs/2612.47486"
+            ],
+            "amorphmat_structure.json.zip": [
+                "https://github.com/atomgptlab/amorphousmat",
+                "https://arxiv.org/abs/2612.47486"
             ]
         },
         "TextSummary": {
