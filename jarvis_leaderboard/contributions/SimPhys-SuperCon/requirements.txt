@@ -1,0 +1,14 @@
+# Core runtime dependencies for SimPhys-SuperCon (JARVIS-Leaderboard SuperCon)
+# Exact tested reference environment:
+#   Python 3.11.18
+#   numpy==2.2.6
+#   pandas==2.3.3
+#   pymatgen==2026.10.24 (pymatgen-core==2026.10.31)
+#   torch==2.6.0+cu124
+#   tabicl==2.2.1 (checkpoint: jingang/TabICL / tabicl-regressor-v2-20260212.ckpt)
+#   (environment also included scikit-learn==1.9.1, scipy==1.17.1)
+numpy>=1.24
+pandas>=2.0
+pymatgen>=2024.1
+torch>=2.1
+tabicl==2.2.1
