@@ -1,0 +1,18 @@
+{
+    "model_name": "FFT reciprocal-lattice template features + ExtraTrees/GBM stacker blend (hex/square separate)",
+    "project_url": "https://huggingface.co/datasets/knc6/microscopygpt-c2db-stem",
+    "date_submitted": "12-19-2026",
+    "author_email": "rscbose.21@gmail.com",
+    "database_version": "knc6/microscopygpt-c2db-stem (Hugging Face, train 3155 / test 352)",
+    "team_name": "rscbose21",
+    "time_taken_seconds": {
+        "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": "approx 2400 (CPU feature extraction + training + inference)"
+    },
+    "language": "python",
+    "os": "linux",
+    "software_used": "numpy,pandas,scipy,pillow,pyarrow,scikit-learn,lightgbm",
+    "hardware_used": "CPU only (no GPU)",
+    "git_url": [
+        "https://github.com/rscbose21/jarvis_leaderboard"
+    ]
+}
