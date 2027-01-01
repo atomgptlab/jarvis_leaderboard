@@ -1,0 +1,11 @@
+{
+  "model_name": "RadarAI-ThermalSites",
+  "team_name": "ZeeLin Gopt",
+  "author_email": "38715200+yangyuwen-bri@users.noreply.github.com",
+  "project_url": "https://github.com/yangyuwen-bri/jarvis_leaderboard/tree/radarai-heat-capacity/jarvis_leaderboard/contributions/radarai_thermal_sites",
+  "git_url": "https://github.com/yangyuwen-bri/jarvis_leaderboard",
+  "date_submitted": "12-30-2026",
+  "time_taken_seconds": 47.514,
+  "software_used": "Python 3.11.12, NumPy 1.26.4, SciPy 1.13.1, ASE 3.24.0",
+  "hardware_used": "Apple Silicon arm64, macOS, one CPU thread"
+}
