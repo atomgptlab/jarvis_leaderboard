@@ -1,0 +1,16 @@
+{
+  "model_name": "SimPhys-SuperCon",
+  "project_url": "https://github.com/simoje/SimPhys",
+  "git_url": "https://github.com/simoje/SimPhys",
+  "date_submitted": "01-01-2027",
+  "author_email": "375478824+simoje@users.noreply.github.com",
+  "team_name": "Simoje",
+  "time_taken_seconds": {
+    "AI-SinglePropertyPrediction-Tc-supercon_chem-test-mae.csv.zip": 1326.89
+  },
+  "language": "python",
+  "os": "windows",
+  "software_used": "Python 3.11.18, NumPy, SciPy, scikit-learn, pymatgen, tabicl==2.2.1, SimPhys",
+  "hardware_used": "NVIDIA GeForce RTX 4060 Laptop GPU (8 GB VRAM)",
+  "notes": "Composition-only symmetric equal-weight Dual-View Physics-Informed In-Context Learning (Full 299d + Compact 142d, raw + sqrt conditional median via TabICLv2). Configuration selected strictly via training-only 5-fold random and chemical-system-grouped CV on the 13,131-sample official train split."
+}
