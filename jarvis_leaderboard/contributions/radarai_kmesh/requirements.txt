@@ -1,0 +1,6 @@
+numpy==1.26.4
+scipy==1.13.1
+ase==3.24.0
+spglib==2.6.0
+lightgbm==4.6.0
+scikit-learn==1.5.2
