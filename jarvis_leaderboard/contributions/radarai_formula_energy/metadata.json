@@ -1,0 +1,11 @@
+{
+  "model_name": "RadarAI-FormulaEnergy",
+  "team_name": "ZeeLin Gopt",
+  "author_email": "38715200+yangyuwen-bri@users.noreply.github.com",
+  "project_url": "https://github.com/yangyuwen-bri/jarvis_leaderboard/tree/radarai-materials/jarvis_leaderboard/contributions/radarai_formula_energy",
+  "git_url": "https://github.com/yangyuwen-bri/jarvis_leaderboard",
+  "date_submitted": "12-30-2026",
+  "time_taken_seconds": 0.98106,
+  "software_used": "Python 3.11.12, NumPy 1.26.4, SciPy 1.13.1",
+  "hardware_used": "Apple Silicon arm64, macOS, one CPU thread"
+}
