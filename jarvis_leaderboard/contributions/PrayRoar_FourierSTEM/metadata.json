@@ -1,0 +1,21 @@
+{
+    "model_name":  "Fourier and autocorrelation STEM CNN",
+    "team_name":  "PrayRoar",
+    "author":  "Shogo Matsumoto",
+    "github":  "shg195",
+    "author_email":  "248658211+shg195@users.noreply.github.com",
+    "date_submitted":  "01-02-2027",
+    "database_version":  "develop 767233c4e1b7778cc292b987c9a7ba633982012f",
+    "project_url":  "https://github.com/atomgptlab/jarvis_leaderboard/tree/develop/jarvis_leaderboard/contributions/PrayRoar_FourierSTEM",
+    "git_url":  [
+                    "https://github.com/atomgptlab/jarvis_leaderboard/tree/develop/jarvis_leaderboard/contributions/PrayRoar_FourierSTEM"
+                ],
+    "language":  "Python",
+    "os":  "Windows 11",
+    "hardware_used":  "Intel Core i7-13700HX and RTX 4060 Laptop GPU",
+    "software_used":  "numpy 2.6.0, requests 2.34.2, torch 2.6.0+cu124, Pillow 12.3.0",
+    "time_taken_seconds":  {
+                               "AI-ImageClass-bravais_class-stem_2d_image-test-acc.csv.zip":  387.53
+                           },
+    "ai_assistance":  "Developed with OpenAI Codex (GPT-6.3-astra)."
+}
