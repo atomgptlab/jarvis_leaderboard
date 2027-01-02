@@ -1,0 +1,16 @@
+{
+  "model_name": "SimPhys-Mag2D",
+  "project_url": "https://github.com/simoje/SimPhys",
+  "git_url": "https://github.com/simoje/SimPhys",
+  "date_submitted": "01-02-2027",
+  "author_email": "375478824+simoje@users.noreply.github.com",
+  "team_name": "Simoje",
+  "time_taken_seconds": {
+    "AI-SinglePropertyPrediction-magnetic_moment-mag2d_chem-test-mae.csv.zip": 27.77
+  },
+  "language": "python",
+  "os": "windows",
+  "software_used": "Python 3.11.18, NumPy, SciPy, scikit-learn, pymatgen, tabicl==2.2.1, SimPhys",
+  "hardware_used": "CPU (22 logical cores; GPU unused)",
+  "notes": "Composition-only physics-informed in-context learning (Electronic157 + 42d analytical octahedral 2D magnetism descriptors + atomic fractions, 220 non-constant features on train) with TabICLv2 raw conditional median. Candidate set and selection criteria were specified in a locally version-controlled protocol before evaluation; C3_full_elec_mag was selected exclusively on the 180-sample training split via 25-fold RepeatedKFold."
+}
