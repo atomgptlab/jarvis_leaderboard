@@ -11,7 +11,7 @@
     "language": "python",
     "os": "linux",
     "software_used": "atomsh==2026.9.3,terminal-bench==0.2.18,docker,vllm",
-    "hardware_used": "local workstation; agent inference served by atomgpt.org from vLLM on an NVIDIA RTX PRO 6000 Blackwell (Qwen/Qwen4-35B-A3B-FP8, served as rtx.qwen4-35b-a3b)",
+    "hardware_used": "agent inference served by atomgpt.org from vLLM on an NVIDIA RTX PRO 6000 Blackwell (Qwen/Qwen4-35B-A3B-FP8, served as rtx.qwen4-35b-a3b)",
     "git_url": [
         "https://github.com/atomgptlab/atomsh"
     ],

@@ -22,8 +22,8 @@
 # finds nothing to install and the agent is silently absent.
 #
 # Two concurrent rather than four: each task builds its own image, and the
-# BuildKit cache they leave behind is not removed by --cleanup. At four it
-# filled a 1 TB disk; prune it (docker builder prune -f) if space runs low.
+# BuildKit cache they leave behind is not removed by --cleanup; at four it
+# can fill a disk. Prune it (docker builder prune -f) if space runs low.
 #
 # version= is pinned: without it the setup script asks pip for
 # atomsh==latest, which is not a valid requirement. Set ATOMSH_API_KEY, or

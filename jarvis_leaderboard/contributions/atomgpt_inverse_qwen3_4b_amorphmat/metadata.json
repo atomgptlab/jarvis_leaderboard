@@ -1,0 +1,20 @@
+{
+    "project_url": "https://arxiv.org/abs/2612.47486",
+    "date_submitted": "12-31-2026",
+    "author_email": "kchoudh2@jhu.edu",
+    "database_version": "AmorphMat aff80 split",
+    "team_name": "JARVIS",
+    "language": "python",
+    "os": "linux",
+    "hardware_used": "one NVIDIA GB10 GPU",
+    "git_url": [
+        "https://github.com/atomgptlab/amorphousmat"
+    ],
+    "model_name": "AtomGPT-Inverse (Qwen3-4B LoRA, formula + density prompt, AmorphMat)",
+    "software_used": "transformers,peft,unsloth,jarvis-tools",
+    "notes": "LoRA fine-tune of unsloth/Qwen3-4B-Base. 5 of 704 test outputs could not be parsed: their structure prediction is left empty (skipped by ccRMSD) and their density prediction is the mean training-set density (5.7029 g/cm3).",
+    "time_taken_seconds": {
+        "AI-AtomGen-structure-amorphmat-test-ccrmsd.csv.zip": "",
+        "AI-AtomGen-density-amorphmat-test-mae.csv.zip": ""
+    }
+}

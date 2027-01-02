@@ -1,0 +1,29 @@
+{
+  "model_name": "alignn_ff_omat_ee50",
+  "project_url": "https://github.com/atomgptlab/alignn",
+  "date_submitted": "12-29-2026",
+  "author_email": "jlee859@jh.edu",
+  "database_version": "09-24-2025",
+  "team_name": "AtomGPTLab",
+  "time_taken_seconds": {
+    "AI-SinglePropertyPrediction-a-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-b-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-c-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-c11-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-c44-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-form_en-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-kv-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-surf_en-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-vac_en-dft_3d_chipsff-test-mae.csv.zip": "426",
+    "AI-SinglePropertyPrediction-vol-dft_3d_chipsff-test-mae.csv.zip": "426"
+  },
+  "language": "python",
+  "os": "linux",
+  "software_used": "chipsff, alignn (pure-torch), jarvis-tools, ase, elastic, torch, numpy, scipy",
+  "hardware_used": "one NVIDIA RTX PRO 6000 Blackwell GPU",
+  "notes": "ALIGNN-FF universal force field alignn_ff_omat_ee50 (alignn_atomwise_pure with element embedding, 4 ALIGNN + 4 GCN layers, 256 hidden features, cutoff 5 A, trained on OMat for 50 epochs). All ten files come from one CHIPS-FF run_main.py run at atomgptlab/chipsff develop commit 22d6eb3 with atomgptlab/alignn develop commit 1e4b0c6: python -m chipsff.run_main --alignn_ff --model_path alignn_ff_omat_ee50 --device cuda --tasks optimize,elastic,surface,vacancy (FIRE with FrechetCellFilter, fmax 0.05 eV/A, up to 200 steps, conventional cells, stress weight 1.0). Packaged with package_leaderboard.py from the alignn_ff_matpes_pbe entry (a, b, c and vol for the JARVIS stored cell; vac_en for the benchmark's vacancydb reference site). Structures and reference values from JARVIS dft_3d 9-24-2025. time_taken_seconds is the sum of the per-material run times chipsff recorded (104 materials, on one GPU), the same for every file because one run produced all ten.",
+  "git_url": [
+    "https://github.com/atomgptlab/alignn",
+    "https://github.com/atomgptlab/chipsff"
+  ]
+}

@@ -939,6 +939,14 @@
             ],
             "dft_3d_small_edos_gamma.json.zip": [
                 "https://doi.org/10.1038/s41524-020-00440-1"
+            ],
+            "amorphmat_density.json.zip": [
+                "https://github.com/atomgptlab/amorphousmat",
+                "https://arxiv.org/abs/2612.47486"
+            ],
+            "amorphmat_structure.json.zip": [
+                "https://github.com/atomgptlab/amorphousmat",
+                "https://arxiv.org/abs/2612.47486"
             ]
         },
         "TextSummary": {
@@ -1592,6 +1600,9 @@
             ],
             "vacancydb_ef.json.zip": [
                 "https://doi.org/10.48550/arXiv.2205.08366"
+            ],
+            "sciglass_amorph_density.json.zip": [
+                "https://github.com/atomgptlab/amorphousmat"
             ]
         },
         "Spectra": {
@@ -1683,6 +1694,9 @@
             ],
             "lj_2d_liquid_viscosity.json.zip": [
                 "https://doi.org/10.1103/PhysRevA.45.5793"
+            ],
+            "sciglass_amorph_density.json.zip": [
+                "https://github.com/atomgptlab/amorphousmat"
             ]
         }
     },

@@ -1,0 +1,18 @@
+{
+    "project_url": "https://github.com/atomgptlab/amorphousmat",
+    "date_submitted": "12-26-2026",
+    "author_email": "kchoudh2@jhu.edu",
+    "database_version": "SciGlass (EPAM, ODbL) / JARVIS-DFT 9-24-2025",
+    "team_name": "JARVIS",
+    "language": "python",
+    "os": "linux",
+    "hardware_used": "GPU workstation cluster",
+    "git_url": [
+        "https://github.com/atomgptlab/amorphousmat"
+    ],
+    "model_name": "NequIP-OAM-XL (nequip-oam-xl)",
+    "software_used": "jarvis-tools,ase,nequip",
+    "time_taken_seconds": {
+        "FF-SinglePropertyPrediction-density-sciglass_amorph-test-mae.csv.zip": ""
+    }
+}
