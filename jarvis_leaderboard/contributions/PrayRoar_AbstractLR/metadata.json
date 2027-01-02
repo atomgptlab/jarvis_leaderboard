@@ -1,0 +1,21 @@
+{
+    "model_name":  "Abstract TF-IDF logistic regression",
+    "team_name":  "PrayRoar",
+    "author":  "Shogo Matsumoto",
+    "github":  "shg195",
+    "author_email":  "248658211+shg195@users.noreply.github.com",
+    "date_submitted":  "01-02-2027",
+    "database_version":  "develop 767233c4e1b7778cc292b987c9a7ba633982012f",
+    "project_url":  "https://github.com/atomgptlab/jarvis_leaderboard/tree/develop/jarvis_leaderboard/contributions/PrayRoar_AbstractLR",
+    "git_url":  [
+                    "https://github.com/atomgptlab/jarvis_leaderboard/tree/develop/jarvis_leaderboard/contributions/PrayRoar_AbstractLR"
+                ],
+    "language":  "Python",
+    "os":  "Windows 11",
+    "hardware_used":  "Intel Core i7-13700HX",
+    "software_used":  "numpy 2.6.0, requests 2.34.2, scipy 1.17.1, scikit-learn 1.8.0",
+    "time_taken_seconds":  {
+                               "AI-TextClass-categories-arXiv-test-acc.csv.zip":  53.7
+                           },
+    "ai_assistance":  "Developed with OpenAI Codex (GPT-6.3-astra)."
+}
